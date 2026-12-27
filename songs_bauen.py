@@ -46,7 +46,7 @@ for i, (ordner, titel, sym) in enumerate(SONGS):
     wav = glob.glob(M + ordner + "/AUSGEWAEHLT_*.wav")[0]; s = slug(titel)
     mp3, jpg = f"songs/{s}.mp3", f"songs/{s}.jpg"
     if not os.path.exists(mp3) or os.path.getmtime(mp3) < os.path.getmtime(wav):
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", wav, "-b:a", "192k", "-metadata", f"title={titel}",
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", wav, "-af", "highpass=f=30,lowshelf=f=90:g=-5,loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100", "-b:a", "192k", "-metadata", f"title={titel}",
                         "-metadata", "artist=Corollary", "-metadata", "album=Minimum Viable Album", "-metadata", f"track={i+1}", mp3], check=True)
     cover(titel, sym, jpg)
     text = open(M + ordner + "/text.txt", encoding="utf8").read().strip()
