@@ -66,6 +66,7 @@ small{{color:#aab}}
 <p class="feed">{BASIS}feed.xml</p>
 {liste}
 <p><small>{e(HINWEIS)}</small></p>
+<p><small><a href="https://davidsabel.de">Impressum &amp; Datenschutz: davidsabel.de</a></small></p>
 </main><script>
 document.querySelectorAll("article").forEach(a=>{{const au=a.querySelector("audio");
 a.querySelectorAll(".tempo button").forEach(b=>b.onclick=()=>{{au.playbackRate=+b.dataset.r;au.defaultPlaybackRate=+b.dataset.r;
