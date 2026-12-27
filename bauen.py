@@ -46,7 +46,7 @@ open("feed.xml", "w").write(f"""<?xml version="1.0" encoding="UTF-8"?>
 </channel>
 </rss>
 """)
-liste = "".join(f"""<article><h2>{e(t)}</h2><p>{e(b)}</p><audio controls preload="none" src="{f}"></audio></article>"""
+liste = "".join(f"""<article><h2>{e(t)}</h2><p>{e(b)}</p><audio controls preload="none" src="{f}"></audio><div class="tempo">Tempo: <button data-r="1" class="an">1×</button><button data-r="1.25">1,25×</button><button data-r="1.5">1,5×</button><button data-r="2">2×</button></div></article>"""
                 for f, t, b, d in reversed(FOLGEN))
 open("index.html", "w").write(f"""<!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -58,6 +58,7 @@ header img{{width:220px;border-radius:16px;box-shadow:0 8px 30px #0008}} h1{{mar
 article{{background:#ffffff12;border-radius:14px;padding:16px 20px;margin:20px 0}} audio{{width:100%}}
 .feed{{background:#ffffff1a;padding:10px 14px;border-radius:10px;font-family:monospace;word-break:break-all}}
 small{{color:#aab}}
+.tempo{{margin-top:8px;color:#bbb;font-size:.9em}} .tempo button{{margin-left:6px;background:#2a2a2a;color:#eee;border:1px solid #555;border-radius:8px;padding:4px 10px;cursor:pointer}} .tempo button.an{{background:#c62828;border-color:#e53935}}
 </style></head><body><main>
 <header><img src="cover.jpg" alt="Cover: CS – Computable Songs"><div><h1>Computable Songs</h1><p>Vertonte Informatik</p></div></header>
 <p>{e(BESCHR)}</p>
@@ -65,6 +66,10 @@ small{{color:#aab}}
 <p class="feed">{BASIS}feed.xml</p>
 {liste}
 <p><small>{e(HINWEIS)}</small></p>
-</main></body></html>
+</main><script>
+document.querySelectorAll("article").forEach(a=>{{const au=a.querySelector("audio");
+a.querySelectorAll(".tempo button").forEach(b=>b.onclick=()=>{{au.playbackRate=+b.dataset.r;au.defaultPlaybackRate=+b.dataset.r;
+a.querySelectorAll(".tempo button").forEach(x=>x.classList.toggle("an",x===b));}});}});
+</script></body></html>
 """)
 print("feed.xml und index.html gebaut,", len(FOLGEN), "Folge(n)")
