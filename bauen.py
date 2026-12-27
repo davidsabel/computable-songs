@@ -70,7 +70,7 @@ small{{color:#aab}}
 <p><b>Abonnieren:</b> In einer Podcast-App (z.&nbsp;B. AntennaPod, Pocket Casts, Apple Podcasts) „Podcast per URL hinzufügen“ wählen und diese Adresse eintragen:</p>
 <p class="feed">{BASIS}feed.xml</p>
 {liste}
-<h2 id="songs">Die Songs: Corollary – „Prototype“</h2>
+<h2 id="songs">Die Songs: Corollary – „Minimum Viable Album“</h2>
 <p>Alle Songs aus dem Podcast ohne Gespräch, als eigener Feed zum Abonnieren:</p>
 <p class="feed">{BASIS}songs.xml</p>
 {songliste}

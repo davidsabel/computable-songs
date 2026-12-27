@@ -38,7 +38,7 @@ def cover(titel, sym, pfad):
     img.paste(rot2, (0, 0), rot2); img.paste(rot, (0, 0), rot); d = ImageDraw.Draw(img)
     ft = ImageFont.truetype(F + "DejaVuSans-Bold.ttf", 92 if len(titel) < 20 else 70)
     d.text((N/2, N*0.80), titel, font=ft, fill=(245, 245, 245), anchor="mm")
-    d.text((N/2, N*0.88), "Corollary · Prototype", font=ImageFont.truetype(F + "DejaVuSans.ttf", 48), fill=(170, 170, 170), anchor="mm")
+    d.text((N/2, N*0.88), "Corollary · Minimum Viable Album", font=ImageFont.truetype(F + "DejaVuSans.ttf", 48), fill=(170, 170, 170), anchor="mm")
     d.text((70, 60), "CS", font=ImageFont.truetype(F + "DejaVuSans-Bold.ttf", 110), fill=(220, 30, 30))
     img.save(pfad, quality=88)
 liste = []; start = datetime(2026, 12, 28, 8, 0, tzinfo=timezone.utc)
@@ -47,7 +47,7 @@ for i, (ordner, titel, sym) in enumerate(SONGS):
     mp3, jpg = f"songs/{s}.mp3", f"songs/{s}.jpg"
     if not os.path.exists(mp3) or os.path.getmtime(mp3) < os.path.getmtime(wav):
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", wav, "-b:a", "192k", "-metadata", f"title={titel}",
-                        "-metadata", "artist=Corollary", "-metadata", "album=Prototype", "-metadata", f"track={i+1}", mp3], check=True)
+                        "-metadata", "artist=Corollary", "-metadata", "album=Minimum Viable Album", "-metadata", f"track={i+1}", mp3], check=True)
     cover(titel, sym, jpg)
     text = open(M + ordner + "/text.txt", encoding="utf8").read().strip()
     dauer = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp3], capture_output=True, text=True).stdout)
@@ -71,11 +71,11 @@ items = "".join(f"""
 open("songs.xml", "w", encoding="utf8").write(f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title>Corollary – Prototype (die Songs zu Computable Songs)</title>
+  <title>Corollary – Minimum Viable Album (die Songs zu Computable Songs)</title>
   <link>{BASIS}</link>
   <atom:link href="{BASIS}songs.xml" rel="self" type="application/rss+xml"/>
   <language>en</language>
-  <description>„Prototype“, das erste Album von Corollary: nur die Musik zum Podcast „Computable Songs – Vertonte Informatik“: Songs über Informatik von der fiktiven Band Corollary, musikalisch vom Britpop angehaucht. Musik KI-generiert mit ACE-Step (Apache 2.0); Idee, Texte und Arrangement: David Sabel mit Claude.</description>
+  <description>„Minimum Viable Album“, das erste Album von Corollary: nur die Musik zum Podcast „Computable Songs – Vertonte Informatik“: Songs über Informatik von der fiktiven Band Corollary, musikalisch vom Britpop angehaucht. Musik KI-generiert mit ACE-Step (Apache 2.0); Idee, Texte und Arrangement: David Sabel mit Claude.</description>
   <itunes:author>Corollary</itunes:author>
   <itunes:type>serial</itunes:type>
   <itunes:image href="{BASIS}cover.jpg"/>
