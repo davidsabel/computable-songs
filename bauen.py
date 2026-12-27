@@ -62,19 +62,21 @@ header img{{width:220px;border-radius:16px;box-shadow:0 8px 30px #0008}} h1{{mar
 article{{background:#ffffff12;border-radius:14px;padding:16px 20px;margin:20px 0}} audio{{width:100%}}
 .feed{{background:#ffffff1a;padding:10px 14px;border-radius:10px;font-family:monospace;word-break:break-all}}
 small{{color:#aab}}
+.qr{{display:flex;gap:14px;align-items:center;flex-wrap:wrap}} .qr img{{width:110px;border-radius:6px}} .qr .feed{{flex:1}}
 .song{{display:flex;gap:16px;align-items:flex-start;background:#ffffff0d;border-radius:12px;padding:12px;margin:12px 0}} .song img{{width:110px;border-radius:8px}} .sd{{flex:1}} .sd audio{{margin:6px 0}} pre{{white-space:pre-wrap;font-family:inherit;color:#ccc;font-size:.92em}} summary{{cursor:pointer;color:#ff6b6b}} h2#songs{{margin-top:40px}}
 .tempo{{margin-top:8px;color:#bbb;font-size:.9em}} .tempo button{{margin-left:6px;background:#2a2a2a;color:#eee;border:1px solid #555;border-radius:8px;padding:4px 10px;cursor:pointer}} .tempo button.an{{background:#c62828;border-color:#e53935}}
 </style></head><body><main>
 <header><img src="cover.jpg" alt="Cover: CS – Computable Songs"><div><h1>Computable Songs</h1><p>Vertonte Informatik</p></div></header>
 <p>{e(BESCHR)}</p>
 <p><b>Abonnieren:</b> In einer Podcast-App (z.&nbsp;B. AntennaPod, Pocket Casts, Apple Podcasts) „Podcast per URL hinzufügen“ wählen und diese Adresse eintragen:</p>
-<p class="feed">{BASIS}feed.xml</p>
+<div class="qr"><img src="qr_feed.png" alt="QR-Code Podcast-Feed"><p class="feed">{BASIS}feed.xml</p></div>
 {liste}
 <h2 id="songs">Die Songs: Corollary – „Minimum Viable Album“</h2>
 <p>Alle Songs aus dem Podcast ohne Gespräch, als eigener Feed zum Abonnieren:</p>
-<p class="feed">{BASIS}songs.xml</p>
+<div class="qr"><img src="qr_songs.png" alt="QR-Code Song-Feed"><p class="feed">{BASIS}songs.xml</p></div>
 {songliste}
 <p><small>{e(HINWEIS)}</small></p>
+<div class="qr"><img src="qr_seite.png" alt="QR-Code Webseite"><p><small>Diese Seite auf dem Handy öffnen</small></p></div>
 <p><small><a href="https://davidsabel.de">Impressum &amp; Datenschutz: davidsabel.de</a></small></p>
 </main><script>
 document.querySelectorAll("article").forEach(a=>{{const au=a.querySelector("audio");
