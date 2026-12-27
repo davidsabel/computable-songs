@@ -8,6 +8,7 @@ header img{width:220px;border-radius:16px;box-shadow:0 8px 30px #0008} h1{margin
 article{background:#ffffff12;border-radius:14px;padding:16px 20px;margin:20px 0} audio{width:100%}
 .feed{background:#ffffff1a;padding:10px 14px;border-radius:10px;font-family:monospace;word-break:break-all}
 small{color:#aab}
+.song{display:flex;gap:16px;align-items:flex-start;background:#ffffff0d;border-radius:12px;padding:12px;margin:12px 0} .song img{width:110px;border-radius:8px} .sd{flex:1} .sd audio{margin:6px 0} pre{white-space:pre-wrap;font-family:inherit;color:#ccc;font-size:.92em} summary{cursor:pointer;color:#ff6b6b} h2#songs{margin-top:40px}
 .tempo{margin-top:8px;color:#bbb;font-size:.9em} .tempo button{margin-left:6px;background:#2a2a2a;color:#eee;border:1px solid #555;border-radius:8px;padding:4px 10px;cursor:pointer} .tempo button.an{background:#c62828;border-color:#e53935}
 </style></head><body><main>
 <header><img src="cover.jpg" alt="Cover: CS – Computable Songs"><div><h1>Computable Songs</h1><p>Vertonte Informatik</p></div></header>
@@ -15,6 +16,487 @@ small{color:#aab}
 <p><b>Abonnieren:</b> In einer Podcast-App (z.&nbsp;B. AntennaPod, Pocket Casts, Apple Podcasts) „Podcast per URL hinzufügen“ wählen und diese Adresse eintragen:</p>
 <p class="feed">https://davidsabel.github.io/computable-songs/feed.xml</p>
 <article><h2>Folge 1: The Halting Song</h2><p>Die erste Folge: LEMMA stellt den Podcast vor und spricht mit Elif über das Halteproblem – von Hilberts Entscheidungsproblem und Turings Aufsatz von 1936 über das Diagonalargument bis zu Praxis, Semi-Entscheidbarkeit, KI und Quantencomputern. Danach: „The Halting Song“.</p><audio controls preload="none" src="folge_01_halting_v2.mp3"></audio><div class="tempo">Tempo: <button data-r="1" class="an">1×</button><button data-r="1.25">1,25×</button><button data-r="1.5">1,5×</button><button data-r="2">2×</button></div></article>
+<h2 id="songs">Die Songs: Corollary – „Prototype“</h2>
+<p>Alle Songs aus dem Podcast ohne Gespräch, als eigener Feed zum Abonnieren:</p>
+<p class="feed">https://davidsabel.github.io/computable-songs/songs.xml</p>
+<div class="song"><img src="songs/the-halting-song.jpg" alt=""><div class="sd"><b>01. The Halting Song</b> <small>2:55</small>
+<audio controls preload="none" src="songs/the-halting-song.mp3"></audio><details><summary>Liedtext</summary><pre>[Verse 1]
+I wrote a program late last night,
+I fed it to itself to see,
+it hummed and hummed, no end in sight,
+will it ever come back to me?
+
+[Pre-Chorus]
+Turing told us long ago,
+some things you never get to know.
+
+[Chorus]
+This is the halting song,
+it may never end, it may go on and on,
+no machine can tell you right or wrong,
+if it ever stops, this halting song.
+
+[Verse 2]
+Build a box that says &quot;it halts&quot;,
+then flip it round and feed it in,
+it loops whenever it says stop,
+diagonal, the trap we&#x27;re in.
+
+[Pre-Chorus]
+Turing told us long ago,
+some things you never get to know.
+
+[Chorus]
+This is the halting song,
+it may never end, it may go on and on,
+no machine can tell you right or wrong,
+if it ever stops, this halting song.
+
+[Bridge]
+Wait for it, wait for it,
+maybe one more step,
+wait for it, wait for it,
+nobody knows yet.
+
+[Final Chorus]
+This is the halting song,
+it may never end, it may go on and on,
+no machine can tell you right or wrong,
+so we just stop... this halting song.</pre></details></div></div><div class="song"><img src="songs/turing-complete.jpg" alt=""><div class="sd"><b>02. Turing Complete</b> <small>3:50</small>
+<audio controls preload="none" src="songs/turing-complete.mp3"></audio><details><summary>Liedtext</summary><pre>[Verse 1]
+An endless tape, a little head,
+it reads a symbol, writes instead,
+it moves to the left, it moves to the right,
+a single state in a single light.
+
+[Pre-Chorus]
+So simple you could build it out of wood,
+and still it does what any machine could.
+
+[Chorus]
+Turing complete, we are Turing complete,
+every computation in a heartbeat,
+Church and Turing on the same street,
+we are Turing complete.
+
+[Verse 2]
+Lambda terms and while-loops too,
+recursive functions, all are true,
+whatever you can compute by hand,
+the tape and the head will understand.
+
+[Pre-Chorus]
+So simple you could build it out of wood,
+and still it does what any machine could.
+
+[Chorus]
+Turing complete, we are Turing complete,
+every computation in a heartbeat,
+Church and Turing on the same street,
+we are Turing complete.
+
+[Bridge]
+And even you and me,
+somewhere in the memory,
+one tape, infinitely long,
+writing down this song.
+
+[Final Chorus]
+Turing complete, we are Turing complete,
+every computation in a heartbeat,
+Church and Turing on the same street,
+we are Turing complete.</pre></details></div></div><div class="song"><img src="songs/lambda-calculus.jpg" alt=""><div class="sd"><b>03. Lambda Calculus</b> <small>3:20</small>
+<audio controls preload="none" src="songs/lambda-calculus.mp3"></audio><details><summary>Liedtext</summary><pre>[Verse 1]
+No numbers, no loops, no memory,
+just variables, wild and free,
+lambda x, a function made,
+apply it, and the game is played.
+
+[Pre-Chorus]
+Beta, reduce it, put the value in,
+alpha, rename it, it is the same again,
+eta, expand it, wrap it up in lambda,
+lambda x, f x, it is the same as f.
+
+[Chorus]
+Lambda calculus, only three rules,
+everything computable, made from these tools,
+Church and Turing, hand in hand,
+the simplest machine in the land.
+
+[Verse 2]
+True is a function, false is too,
+numbers are functions, through and through,
+reduce it this way, reduce it that,
+the normal form is where it is at.
+
+[Pre-Chorus]
+Omega spins, x applied to x,
+round and round, it never rests.
+
+[Chorus]
+Lambda calculus, only three rules,
+everything computable, made from these tools,
+Church and Turing, hand in hand,
+the simplest machine in the land.
+
+[Bridge]
+How can you call yourself with no name?
+Y, the fixpoint, plays the game,
+Y of f is f of Y of f,
+again, again, again.
+
+[Verse 3]
+And still it is not the smallest one,
+S and K and the work is done,
+I is S K K, you see,
+two little letters set you free.
+
+[Final Chorus]
+Lambda calculus, only three rules,
+from Lisp to Haskell, the root of the tools,
+Church and Turing, hand in hand,
+the simplest machine in the land.</pre></details></div></div><div class="song"><img src="songs/contextual-equivalence.jpg" alt=""><div class="sd"><b>04. Contextual Equivalence</b> <small>3:20</small>
+<audio controls preload="none" src="songs/contextual-equivalence.mp3"></audio><details><summary>Liedtext</summary><pre>[Verse 1]
+Two programs written in a different way,
+one is clever, one is plain as day,
+how do I know that they mean the same?
+Not by the look, not by the name.
+
+[Pre-Chorus]
+Put them in a hole, in a context C,
+run them and watch what the outcome will be.
+
+[Chorus]
+Contextual equivalence,
+no context in the world can tell the difference,
+if one converges, so does the other,
+indistinguishable, one like the other.
+
+[Verse 2]
+For all contexts, that is the hardest part,
+infinitely many, where do I start?
+When the choice is free, nondeterministic,
+one convergence will not do the trick.
+
+[Pre-Chorus]
+May converge, there is a way that ends,
+must converge, on every path it ends,
+should converge, it can always reach the end,
+may, must and should, my three best friends.
+
+[Chorus]
+Contextual equivalence,
+no context in the world can tell the difference,
+if one converges, so does the other,
+indistinguishable, one like the other.
+
+[Bridge]
+Concurrent threads that race through the night,
+probabilities, a coin in flight,
+state and effects, wherever you go,
+the same idea, the same tableau.
+
+[Verse 3]
+Every optimization, every rewrite you dare,
+the compiler swaps the code, but do you care?
+If it is correct, it cannot be seen,
+equivalence is what we mean.
+
+[Final Chorus]
+Contextual equivalence,
+no context in the world can tell the difference,
+if one converges, so does the other,
+I cannot tell you apart, my program, my brother.</pre></details></div></div><div class="song"><img src="songs/p-versus-np.jpg" alt=""><div class="sd"><b>05. P versus NP</b> <small>3:30</small>
+<audio controls preload="none" src="songs/p-versus-np.mp3"></audio><details><summary>Liedtext</summary><pre>[Verse 1]
+I can check your answer in the blink of an eye,
+give me the certificate, I will tell you if you lie,
+but finding it myself, that is another game,
+exponential nights, and they all look the same.
+
+[Pre-Chorus]
+Easy to verify, hard to find,
+polynomial time is on my mind.
+
+[Chorus]
+P versus NP,
+is it hard or is it only hard for me?
+If you can check it, can you solve it too?
+Nobody knows, and I am still waiting for you.
+
+[Verse 2]
+Cook and Levin found the key,
+satisfiability, the first NP-complete,
+reduce it, reduce it, one problem to the next,
+the traveling salesman, the colouring, the rest.
+
+[Pre-Chorus]
+Solve one fast and you solve them all,
+one domino, and the whole world falls.
+
+[Chorus]
+P versus NP,
+is it hard or is it only hard for me?
+If you can check it, can you solve it too?
+Nobody knows, and I am still waiting for you.
+
+[Bridge]
+If P equals NP, the locks would break,
+every secret open, every key we make,
+a million-dollar question, and nobody can say,
+most of us believe they are different anyway.
+
+[Verse 3]
+So I asked the machines in the middle of the night,
+Claude and ChatGPT, will you get it right?
+Anthropic, OpenAI, all the GPUs ablaze,
+will you solve it once and for all in a couple of days?
+
+[Final Chorus]
+P versus NP,
+the answer is clear, but where is the proof for me?
+P is not NP, we all know it is true,
+but a proof is a proof, and it is still overdue.</pre></details></div></div><div class="song"><img src="songs/invariant.jpg" alt=""><div class="sd"><b>06. Invariant</b> <small>3:30</small>
+<audio controls preload="none" src="songs/invariant.mp3"></audio><details><summary>Liedtext</summary><pre>[Verse 1]
+Before the loop begins, I know you&#x27;re there,
+a quiet truth I carry everywhere,
+through every turn, through every step I take,
+you hold, no matter what I change or break.
+
+[Pre-Chorus]
+The tests can only show I&#x27;m wrong,
+but you were proven all along.
+
+[Chorus]
+You are my invariant,
+you stay true through every loop,
+when the guard turns false at last,
+you&#x27;re still there to see me through,
+my invariant.
+
+[Verse 2]
+Precondition, P, the way we met,
+postcondition, Q, the end not yet,
+Hoare wrote it down in brackets on a page,
+a promise kept in every single stage.
+
+[Pre-Chorus]
+The tests can only show I&#x27;m wrong,
+but you were proven all along.
+
+[Chorus]
+You are my invariant,
+you stay true through every loop,
+when the guard turns false at last,
+you&#x27;re still there to see me through,
+my invariant.
+
+[Bridge]
+And if the loop should run forever,
+partial is the truth we hold,
+but I proved that we terminate,
+a variant decreasing as we grow old.
+
+[Final Chorus]
+You are my invariant,
+you stay true through every loop,
+when the guard turns false at last,
+you&#x27;re still there to see me through,
+my invariant.</pre></details></div></div><div class="song"><img src="songs/recursion-base-case.jpg" alt=""><div class="sd"><b>07. Recursion (Base Case)</b> <small>3:20</small>
+<audio controls preload="none" src="songs/recursion-base-case.mp3"></audio><details><summary>Liedtext</summary><pre>[Verse 1]
+To understand recursion, first you need,
+to understand recursion, yes indeed,
+I called myself and I called myself again,
+a little smaller every time, my friend.
+
+[Pre-Chorus]
+Down, down, down the stack I go,
+how far down? I need to know!
+
+[Chorus]
+Give me a base case, baby,
+or I&#x27;ll fall forever, maybe,
+n equals one and then I&#x27;m home,
+base case, I&#x27;m not alone.
+
+[Verse 2]
+Induction says if it holds for n,
+it holds for n plus one, and then,
+start at one and climb the stair,
+the whole of N is standing there.
+
+[Pre-Chorus]
+Down, down, down the stack I go,
+how far down? I need to know!
+
+[Chorus]
+Give me a base case, baby,
+or I&#x27;ll fall forever, maybe,
+n equals one and then I&#x27;m home,
+base case, I&#x27;m not alone.
+
+[Bridge]
+Stack overflow, stack overflow,
+too many calls, and down we go,
+stack overflow, stack overflow,
+where&#x27;s my base case? Don&#x27;t you know?
+
+[Final Chorus]
+Give me a base case, baby,
+or I&#x27;ll fall forever, maybe,
+n equals one and then I&#x27;m home,
+base case, I&#x27;m not alone.</pre></details></div></div><div class="song"><img src="songs/undecidable-heart.jpg" alt=""><div class="sd"><b>08. Undecidable Heart</b> <small>6:21</small>
+<audio controls preload="none" src="songs/undecidable-heart.mp3"></audio><details><summary>Liedtext</summary><pre>[Verse 1]
+I built a system, clean and strong,
+axioms that couldn&#x27;t be wrong,
+then a sentence crept in through the door,
+it said: you&#x27;ll never prove me, nothing more.
+
+[Pre-Chorus]
+If you prove me, you&#x27;re a lie,
+if you can&#x27;t, then I am right.
+
+[Chorus]
+Undecidable heart,
+true but unprovable from the start,
+Gödel wrote it in the dark,
+there&#x27;s a truth beyond the mark,
+undecidable heart.
+
+[Verse 2]
+Add the sentence, make it new,
+another one will slip right through,
+no finite list of rules can hold,
+everything that&#x27;s true, I&#x27;m told.
+
+[Pre-Chorus]
+If you prove me, you&#x27;re a lie,
+if you can&#x27;t, then I am right.
+
+[Chorus]
+Undecidable heart,
+true but unprovable from the start,
+Gödel wrote it in the dark,
+there&#x27;s a truth beyond the mark,
+undecidable heart.
+
+[Bridge]
+And can the system say it&#x27;s sound?
+Not from inside, not from this ground,
+consistency, you cannot show,
+some things the heart can only know.
+
+[Final Chorus]
+Undecidable heart,
+true but unprovable from the start,
+Gödel wrote it in the dark,
+there&#x27;s a truth beyond the mark,
+undecidable heart.</pre></details></div></div><div class="song"><img src="songs/garbage-collector.jpg" alt=""><div class="sd"><b>09. Garbage Collector</b> <small>3:30</small>
+<audio controls preload="none" src="songs/garbage-collector.mp3"></audio><details><summary>Liedtext</summary><pre>[Verse 1]
+You left your things all over my heap,
+old pointers to promises you didn&#x27;t keep,
+nobody&#x27;s referencing you anymore,
+so here I come, I&#x27;m knocking on your door.
+
+[Pre-Chorus]
+Mark, mark, mark the ones I still need,
+sweep, sweep, sweep away the rest.
+
+[Chorus]
+I&#x27;m the garbage collector,
+I take what nobody wants,
+the memories unreachable,
+the objects and the haunts,
+let it go, let it go, I&#x27;m the garbage collector.
+
+[Verse 2]
+Two old lovers in a cycle stuck,
+pointing at each other, out of luck,
+counting references will never set them free,
+but tracing from the roots, they&#x27;re gone for me.
+
+[Pre-Chorus]
+Mark, mark, mark the ones I still need,
+sweep, sweep, sweep away the rest.
+
+[Chorus]
+I&#x27;m the garbage collector,
+I take what nobody wants,
+the memories unreachable,
+the objects and the haunts,
+let it go, let it go, I&#x27;m the garbage collector.
+
+[Bridge]
+Stop the world, just for a while,
+I&#x27;ll clean it up, I&#x27;ll make you smile,
+and if I pause, forgive me, dear,
+some things we just can&#x27;t keep in here.
+
+[Final Chorus]
+I&#x27;m the garbage collector,
+I take what nobody wants,
+the memories unreachable,
+the objects and the haunts,
+let it go, let it go, I&#x27;m the garbage collector.</pre></details></div></div><div class="song"><img src="songs/did-we-code-ourselves-away.jpg" alt=""><div class="sd"><b>10. Did We Code Ourselves Away?</b> <small>2:54</small>
+<audio controls preload="none" src="songs/did-we-code-ourselves-away.mp3"></audio><details><summary>Liedtext</summary><pre>[Verse 1]
+It starts with a thought on a napkin at night,
+a world in my head that I cannot get right,
+I draw it in boxes, I draw it in states,
+I give it a shape before it is too late.
+
+[Pre-Chorus]
+And we taught the machines how to think,
+now they are writing faster than we blink.
+
+[Chorus]
+Did we code ourselves away?
+Built the thing that takes our place?
+They say we are the last computer scientists,
+but we do not believe it, we still exist.
+
+[Verse 2]
+Agents that plan and agents that try,
+a thousand lines in the blink of an eye,
+they speak like they know, they sound so sure,
+but nobody asks what the answers are for.
+
+[Pre-Chorus]
+And the screen glows blue on my tired face,
+is there anything left that we cannot replace?
+
+[Chorus]
+Did we code ourselves away?
+Built the thing that takes our place?
+They say we are the last computer scientists,
+but we do not believe it, we still exist.
+
+[Bridge]
+Who will ask the question why?
+Who can tell the truth from a lie?
+A proof in the dark, a light in the code,
+verified, verified, all the way home.
+
+[Final Chorus]
+We did not code ourselves away,
+we are the ones who know what is true today,
+we are not the last computer scientists,
+we do not believe it, we still exist.</pre></details></div></div><div class="song"><img src="songs/hello-world-reprise.jpg" alt=""><div class="sd"><b>11. Hello, World (Reprise)</b> <small>1:50</small>
+<audio controls preload="none" src="songs/hello-world-reprise.mp3"></audio><details><summary>Liedtext</summary><pre>[Verse]
+Hello, world, it&#x27;s me again,
+the very first line I ever penned,
+a cursor blinking in the night,
+two words, and everything was bright.
+
+[Chorus]
+Hello, world, hello, world,
+after all the proofs and code,
+hello, world, hello, world,
+I&#x27;m still walking down this road.
+
+[Outro]
+Hello, world,
+goodbye, world,
+hello.</pre></details></div></div>
 <p><small>Stimmen und Musik sind KI-generiert: Sprache mit Qwen3-TTS (Alibaba, Apache 2.0), die Stimmen von LEMMA und den Gästen sind aus Textbeschreibungen entworfen und gehören keiner echten Person. Musik mit ACE-Step (Apache 2.0), gespielt von der fiktiven Band Corollary. Idee, Texte und Arrangement: David Sabel mit Claude.</small></p>
 <p><small><a href="https://davidsabel.de">Impressum &amp; Datenschutz: davidsabel.de</a></small></p>
 </main><script>

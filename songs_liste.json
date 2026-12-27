@@ -1,0 +1,112 @@
+[
+ {
+  "nr": 1,
+  "titel": "The Halting Song",
+  "mp3": "songs/the-halting-song.mp3",
+  "jpg": "songs/the-halting-song.jpg",
+  "text": "[Verse 1]\nI wrote a program late last night,\nI fed it to itself to see,\nit hummed and hummed, no end in sight,\nwill it ever come back to me?\n\n[Pre-Chorus]\nTuring told us long ago,\nsome things you never get to know.\n\n[Chorus]\nThis is the halting song,\nit may never end, it may go on and on,\nno machine can tell you right or wrong,\nif it ever stops, this halting song.\n\n[Verse 2]\nBuild a box that says \"it halts\",\nthen flip it round and feed it in,\nit loops whenever it says stop,\ndiagonal, the trap we're in.\n\n[Pre-Chorus]\nTuring told us long ago,\nsome things you never get to know.\n\n[Chorus]\nThis is the halting song,\nit may never end, it may go on and on,\nno machine can tell you right or wrong,\nif it ever stops, this halting song.\n\n[Bridge]\nWait for it, wait for it,\nmaybe one more step,\nwait for it, wait for it,\nnobody knows yet.\n\n[Final Chorus]\nThis is the halting song,\nit may never end, it may go on and on,\nno machine can tell you right or wrong,\nso we just stop... this halting song.",
+  "groesse": 4217599,
+  "dauer": "2:55",
+  "datum": "Mon, 28 Dec 2026 08:00:00 +0000"
+ },
+ {
+  "nr": 2,
+  "titel": "Turing Complete",
+  "mp3": "songs/turing-complete.mp3",
+  "jpg": "songs/turing-complete.jpg",
+  "text": "[Verse 1]\nAn endless tape, a little head,\nit reads a symbol, writes instead,\nit moves to the left, it moves to the right,\na single state in a single light.\n\n[Pre-Chorus]\nSo simple you could build it out of wood,\nand still it does what any machine could.\n\n[Chorus]\nTuring complete, we are Turing complete,\nevery computation in a heartbeat,\nChurch and Turing on the same street,\nwe are Turing complete.\n\n[Verse 2]\nLambda terms and while-loops too,\nrecursive functions, all are true,\nwhatever you can compute by hand,\nthe tape and the head will understand.\n\n[Pre-Chorus]\nSo simple you could build it out of wood,\nand still it does what any machine could.\n\n[Chorus]\nTuring complete, we are Turing complete,\nevery computation in a heartbeat,\nChurch and Turing on the same street,\nwe are Turing complete.\n\n[Bridge]\nAnd even you and me,\nsomewhere in the memory,\none tape, infinitely long,\nwriting down this song.\n\n[Final Chorus]\nTuring complete, we are Turing complete,\nevery computation in a heartbeat,\nChurch and Turing on the same street,\nwe are Turing complete.",
+  "groesse": 5521662,
+  "dauer": "3:50",
+  "datum": "Mon, 28 Dec 2026 07:59:00 +0000"
+ },
+ {
+  "nr": 3,
+  "titel": "Lambda Calculus",
+  "mp3": "songs/lambda-calculus.mp3",
+  "jpg": "songs/lambda-calculus.jpg",
+  "text": "[Verse 1]\nNo numbers, no loops, no memory,\njust variables, wild and free,\nlambda x, a function made,\napply it, and the game is played.\n\n[Pre-Chorus]\nBeta, reduce it, put the value in,\nalpha, rename it, it is the same again,\neta, expand it, wrap it up in lambda,\nlambda x, f x, it is the same as f.\n\n[Chorus]\nLambda calculus, only three rules,\neverything computable, made from these tools,\nChurch and Turing, hand in hand,\nthe simplest machine in the land.\n\n[Verse 2]\nTrue is a function, false is too,\nnumbers are functions, through and through,\nreduce it this way, reduce it that,\nthe normal form is where it is at.\n\n[Pre-Chorus]\nOmega spins, x applied to x,\nround and round, it never rests.\n\n[Chorus]\nLambda calculus, only three rules,\neverything computable, made from these tools,\nChurch and Turing, hand in hand,\nthe simplest machine in the land.\n\n[Bridge]\nHow can you call yourself with no name?\nY, the fixpoint, plays the game,\nY of f is f of Y of f,\nagain, again, again.\n\n[Verse 3]\nAnd still it is not the smallest one,\nS and K and the work is done,\nI is S K K, you see,\ntwo little letters set you free.\n\n[Final Chorus]\nLambda calculus, only three rules,\nfrom Lisp to Haskell, the root of the tools,\nChurch and Turing, hand in hand,\nthe simplest machine in the land.",
+  "groesse": 4802238,
+  "dauer": "3:20",
+  "datum": "Mon, 28 Dec 2026 07:58:00 +0000"
+ },
+ {
+  "nr": 4,
+  "titel": "Contextual Equivalence",
+  "mp3": "songs/contextual-equivalence.mp3",
+  "jpg": "songs/contextual-equivalence.jpg",
+  "text": "[Verse 1]\nTwo programs written in a different way,\none is clever, one is plain as day,\nhow do I know that they mean the same?\nNot by the look, not by the name.\n\n[Pre-Chorus]\nPut them in a hole, in a context C,\nrun them and watch what the outcome will be.\n\n[Chorus]\nContextual equivalence,\nno context in the world can tell the difference,\nif one converges, so does the other,\nindistinguishable, one like the other.\n\n[Verse 2]\nFor all contexts, that is the hardest part,\ninfinitely many, where do I start?\nWhen the choice is free, nondeterministic,\none convergence will not do the trick.\n\n[Pre-Chorus]\nMay converge, there is a way that ends,\nmust converge, on every path it ends,\nshould converge, it can always reach the end,\nmay, must and should, my three best friends.\n\n[Chorus]\nContextual equivalence,\nno context in the world can tell the difference,\nif one converges, so does the other,\nindistinguishable, one like the other.\n\n[Bridge]\nConcurrent threads that race through the night,\nprobabilities, a coin in flight,\nstate and effects, wherever you go,\nthe same idea, the same tableau.\n\n[Verse 3]\nEvery optimization, every rewrite you dare,\nthe compiler swaps the code, but do you care?\nIf it is correct, it cannot be seen,\nequivalence is what we mean.\n\n[Final Chorus]\nContextual equivalence,\nno context in the world can tell the difference,\nif one converges, so does the other,\nI cannot tell you apart, my program, my brother.",
+  "groesse": 4802245,
+  "dauer": "3:20",
+  "datum": "Mon, 28 Dec 2026 07:57:00 +0000"
+ },
+ {
+  "nr": 5,
+  "titel": "P versus NP",
+  "mp3": "songs/p-versus-np.mp3",
+  "jpg": "songs/p-versus-np.jpg",
+  "text": "[Verse 1]\nI can check your answer in the blink of an eye,\ngive me the certificate, I will tell you if you lie,\nbut finding it myself, that is another game,\nexponential nights, and they all look the same.\n\n[Pre-Chorus]\nEasy to verify, hard to find,\npolynomial time is on my mind.\n\n[Chorus]\nP versus NP,\nis it hard or is it only hard for me?\nIf you can check it, can you solve it too?\nNobody knows, and I am still waiting for you.\n\n[Verse 2]\nCook and Levin found the key,\nsatisfiability, the first NP-complete,\nreduce it, reduce it, one problem to the next,\nthe traveling salesman, the colouring, the rest.\n\n[Pre-Chorus]\nSolve one fast and you solve them all,\none domino, and the whole world falls.\n\n[Chorus]\nP versus NP,\nis it hard or is it only hard for me?\nIf you can check it, can you solve it too?\nNobody knows, and I am still waiting for you.\n\n[Bridge]\nIf P equals NP, the locks would break,\nevery secret open, every key we make,\na million-dollar question, and nobody can say,\nmost of us believe they are different anyway.\n\n[Verse 3]\nSo I asked the machines in the middle of the night,\nClaude and ChatGPT, will you get it right?\nAnthropic, OpenAI, all the GPUs ablaze,\nwill you solve it once and for all in a couple of days?\n\n[Final Chorus]\nP versus NP,\nthe answer is clear, but where is the proof for me?\nP is not NP, we all know it is true,\nbut a proof is a proof, and it is still overdue.",
+  "groesse": 5041274,
+  "dauer": "3:30",
+  "datum": "Mon, 28 Dec 2026 07:56:00 +0000"
+ },
+ {
+  "nr": 6,
+  "titel": "Invariant",
+  "mp3": "songs/invariant.mp3",
+  "jpg": "songs/invariant.jpg",
+  "text": "[Verse 1]\nBefore the loop begins, I know you're there,\na quiet truth I carry everywhere,\nthrough every turn, through every step I take,\nyou hold, no matter what I change or break.\n\n[Pre-Chorus]\nThe tests can only show I'm wrong,\nbut you were proven all along.\n\n[Chorus]\nYou are my invariant,\nyou stay true through every loop,\nwhen the guard turns false at last,\nyou're still there to see me through,\nmy invariant.\n\n[Verse 2]\nPrecondition, P, the way we met,\npostcondition, Q, the end not yet,\nHoare wrote it down in brackets on a page,\na promise kept in every single stage.\n\n[Pre-Chorus]\nThe tests can only show I'm wrong,\nbut you were proven all along.\n\n[Chorus]\nYou are my invariant,\nyou stay true through every loop,\nwhen the guard turns false at last,\nyou're still there to see me through,\nmy invariant.\n\n[Bridge]\nAnd if the loop should run forever,\npartial is the truth we hold,\nbut I proved that we terminate,\na variant decreasing as we grow old.\n\n[Final Chorus]\nYou are my invariant,\nyou stay true through every loop,\nwhen the guard turns false at last,\nyou're still there to see me through,\nmy invariant.",
+  "groesse": 5041272,
+  "dauer": "3:30",
+  "datum": "Mon, 28 Dec 2026 07:55:00 +0000"
+ },
+ {
+  "nr": 7,
+  "titel": "Recursion (Base Case)",
+  "mp3": "songs/recursion-base-case.mp3",
+  "jpg": "songs/recursion-base-case.jpg",
+  "text": "[Verse 1]\nTo understand recursion, first you need,\nto understand recursion, yes indeed,\nI called myself and I called myself again,\na little smaller every time, my friend.\n\n[Pre-Chorus]\nDown, down, down the stack I go,\nhow far down? I need to know!\n\n[Chorus]\nGive me a base case, baby,\nor I'll fall forever, maybe,\nn equals one and then I'm home,\nbase case, I'm not alone.\n\n[Verse 2]\nInduction says if it holds for n,\nit holds for n plus one, and then,\nstart at one and climb the stair,\nthe whole of N is standing there.\n\n[Pre-Chorus]\nDown, down, down the stack I go,\nhow far down? I need to know!\n\n[Chorus]\nGive me a base case, baby,\nor I'll fall forever, maybe,\nn equals one and then I'm home,\nbase case, I'm not alone.\n\n[Bridge]\nStack overflow, stack overflow,\ntoo many calls, and down we go,\nstack overflow, stack overflow,\nwhere's my base case? Don't you know?\n\n[Final Chorus]\nGive me a base case, baby,\nor I'll fall forever, maybe,\nn equals one and then I'm home,\nbase case, I'm not alone.",
+  "groesse": 4801668,
+  "dauer": "3:20",
+  "datum": "Mon, 28 Dec 2026 07:54:00 +0000"
+ },
+ {
+  "nr": 8,
+  "titel": "Undecidable Heart",
+  "mp3": "songs/undecidable-heart.mp3",
+  "jpg": "songs/undecidable-heart.jpg",
+  "text": "[Verse 1]\nI built a system, clean and strong,\naxioms that couldn't be wrong,\nthen a sentence crept in through the door,\nit said: you'll never prove me, nothing more.\n\n[Pre-Chorus]\nIf you prove me, you're a lie,\nif you can't, then I am right.\n\n[Chorus]\nUndecidable heart,\ntrue but unprovable from the start,\nGödel wrote it in the dark,\nthere's a truth beyond the mark,\nundecidable heart.\n\n[Verse 2]\nAdd the sentence, make it new,\nanother one will slip right through,\nno finite list of rules can hold,\neverything that's true, I'm told.\n\n[Pre-Chorus]\nIf you prove me, you're a lie,\nif you can't, then I am right.\n\n[Chorus]\nUndecidable heart,\ntrue but unprovable from the start,\nGödel wrote it in the dark,\nthere's a truth beyond the mark,\nundecidable heart.\n\n[Bridge]\nAnd can the system say it's sound?\nNot from inside, not from this ground,\nconsistency, you cannot show,\nsome things the heart can only know.\n\n[Final Chorus]\nUndecidable heart,\ntrue but unprovable from the start,\nGödel wrote it in the dark,\nthere's a truth beyond the mark,\nundecidable heart.",
+  "groesse": 9152192,
+  "dauer": "6:21",
+  "datum": "Mon, 28 Dec 2026 07:53:00 +0000"
+ },
+ {
+  "nr": 9,
+  "titel": "Garbage Collector",
+  "mp3": "songs/garbage-collector.mp3",
+  "jpg": "songs/garbage-collector.jpg",
+  "text": "[Verse 1]\nYou left your things all over my heap,\nold pointers to promises you didn't keep,\nnobody's referencing you anymore,\nso here I come, I'm knocking on your door.\n\n[Pre-Chorus]\nMark, mark, mark the ones I still need,\nsweep, sweep, sweep away the rest.\n\n[Chorus]\nI'm the garbage collector,\nI take what nobody wants,\nthe memories unreachable,\nthe objects and the haunts,\nlet it go, let it go, I'm the garbage collector.\n\n[Verse 2]\nTwo old lovers in a cycle stuck,\npointing at each other, out of luck,\ncounting references will never set them free,\nbut tracing from the roots, they're gone for me.\n\n[Pre-Chorus]\nMark, mark, mark the ones I still need,\nsweep, sweep, sweep away the rest.\n\n[Chorus]\nI'm the garbage collector,\nI take what nobody wants,\nthe memories unreachable,\nthe objects and the haunts,\nlet it go, let it go, I'm the garbage collector.\n\n[Bridge]\nStop the world, just for a while,\nI'll clean it up, I'll make you smile,\nand if I pause, forgive me, dear,\nsome things we just can't keep in here.\n\n[Final Chorus]\nI'm the garbage collector,\nI take what nobody wants,\nthe memories unreachable,\nthe objects and the haunts,\nlet it go, let it go, I'm the garbage collector.",
+  "groesse": 5041280,
+  "dauer": "3:30",
+  "datum": "Mon, 28 Dec 2026 07:52:00 +0000"
+ },
+ {
+  "nr": 10,
+  "titel": "Did We Code Ourselves Away?",
+  "mp3": "songs/did-we-code-ourselves-away.mp3",
+  "jpg": "songs/did-we-code-ourselves-away.jpg",
+  "text": "[Verse 1]\nIt starts with a thought on a napkin at night,\na world in my head that I cannot get right,\nI draw it in boxes, I draw it in states,\nI give it a shape before it is too late.\n\n[Pre-Chorus]\nAnd we taught the machines how to think,\nnow they are writing faster than we blink.\n\n[Chorus]\nDid we code ourselves away?\nBuilt the thing that takes our place?\nThey say we are the last computer scientists,\nbut we do not believe it, we still exist.\n\n[Verse 2]\nAgents that plan and agents that try,\na thousand lines in the blink of an eye,\nthey speak like they know, they sound so sure,\nbut nobody asks what the answers are for.\n\n[Pre-Chorus]\nAnd the screen glows blue on my tired face,\nis there anything left that we cannot replace?\n\n[Chorus]\nDid we code ourselves away?\nBuilt the thing that takes our place?\nThey say we are the last computer scientists,\nbut we do not believe it, we still exist.\n\n[Bridge]\nWho will ask the question why?\nWho can tell the truth from a lie?\nA proof in the dark, a light in the code,\nverified, verified, all the way home.\n\n[Final Chorus]\nWe did not code ourselves away,\nwe are the ones who know what is true today,\nwe are not the last computer scientists,\nwe do not believe it, we still exist.",
+  "groesse": 4177291,
+  "dauer": "2:54",
+  "datum": "Mon, 28 Dec 2026 07:51:00 +0000"
+ },
+ {
+  "nr": 11,
+  "titel": "Hello, World (Reprise)",
+  "mp3": "songs/hello-world-reprise.mp3",
+  "jpg": "songs/hello-world-reprise.jpg",
+  "text": "[Verse]\nHello, world, it's me again,\nthe very first line I ever penned,\na cursor blinking in the night,\ntwo words, and everything was bright.\n\n[Chorus]\nHello, world, hello, world,\nafter all the proofs and code,\nhello, world, hello, world,\nI'm still walking down this road.\n\n[Outro]\nHello, world,\ngoodbye, world,\nhello.",
+  "groesse": 2641670,
+  "dauer": "1:50",
+  "datum": "Mon, 28 Dec 2026 07:50:00 +0000"
+ }
+]

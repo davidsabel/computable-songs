@@ -1,0 +1,613 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Corollary – Prototype (die Songs zu Computable Songs)</title>
+  <link>https://davidsabel.github.io/computable-songs/</link>
+  <atom:link href="https://davidsabel.github.io/computable-songs/songs.xml" rel="self" type="application/rss+xml"/>
+  <language>en</language>
+  <description>„Prototype“, das erste Album von Corollary: nur die Musik zum Podcast „Computable Songs – Vertonte Informatik“: Songs über Informatik von der fiktiven Band Corollary, musikalisch vom Britpop angehaucht. Musik KI-generiert mit ACE-Step (Apache 2.0); Idee, Texte und Arrangement: David Sabel mit Claude.</description>
+  <itunes:author>Corollary</itunes:author>
+  <itunes:type>serial</itunes:type>
+  <itunes:image href="https://davidsabel.github.io/computable-songs/cover.jpg"/>
+  <itunes:category text="Music"/>
+  <itunes:explicit>false</itunes:explicit>
+  <item>
+    <title>01. The Halting Song</title>
+    <description>[Verse 1]
+I wrote a program late last night,
+I fed it to itself to see,
+it hummed and hummed, no end in sight,
+will it ever come back to me?
+
+[Pre-Chorus]
+Turing told us long ago,
+some things you never get to know.
+
+[Chorus]
+This is the halting song,
+it may never end, it may go on and on,
+no machine can tell you right or wrong,
+if it ever stops, this halting song.
+
+[Verse 2]
+Build a box that says &quot;it halts&quot;,
+then flip it round and feed it in,
+it loops whenever it says stop,
+diagonal, the trap we&#x27;re in.
+
+[Pre-Chorus]
+Turing told us long ago,
+some things you never get to know.
+
+[Chorus]
+This is the halting song,
+it may never end, it may go on and on,
+no machine can tell you right or wrong,
+if it ever stops, this halting song.
+
+[Bridge]
+Wait for it, wait for it,
+maybe one more step,
+wait for it, wait for it,
+nobody knows yet.
+
+[Final Chorus]
+This is the halting song,
+it may never end, it may go on and on,
+no machine can tell you right or wrong,
+so we just stop... this halting song.</description>
+    <content:encoded><![CDATA[<p>[Verse 1]<br>I wrote a program late last night,<br>I fed it to itself to see,<br>it hummed and hummed, no end in sight,<br>will it ever come back to me?<br><br>[Pre-Chorus]<br>Turing told us long ago,<br>some things you never get to know.<br><br>[Chorus]<br>This is the halting song,<br>it may never end, it may go on and on,<br>no machine can tell you right or wrong,<br>if it ever stops, this halting song.<br><br>[Verse 2]<br>Build a box that says "it halts",<br>then flip it round and feed it in,<br>it loops whenever it says stop,<br>diagonal, the trap we're in.<br><br>[Pre-Chorus]<br>Turing told us long ago,<br>some things you never get to know.<br><br>[Chorus]<br>This is the halting song,<br>it may never end, it may go on and on,<br>no machine can tell you right or wrong,<br>if it ever stops, this halting song.<br><br>[Bridge]<br>Wait for it, wait for it,<br>maybe one more step,<br>wait for it, wait for it,<br>nobody knows yet.<br><br>[Final Chorus]<br>This is the halting song,<br>it may never end, it may go on and on,<br>no machine can tell you right or wrong,<br>so we just stop... this halting song.</p>]]></content:encoded>
+    <enclosure url="https://davidsabel.github.io/computable-songs/songs/the-halting-song.mp3" length="4217599" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-song-the-halting-song</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+    <itunes:image href="https://davidsabel.github.io/computable-songs/songs/the-halting-song.jpg"/>
+    <itunes:episode>1</itunes:episode>
+    <itunes:duration>2:55</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>02. Turing Complete</title>
+    <description>[Verse 1]
+An endless tape, a little head,
+it reads a symbol, writes instead,
+it moves to the left, it moves to the right,
+a single state in a single light.
+
+[Pre-Chorus]
+So simple you could build it out of wood,
+and still it does what any machine could.
+
+[Chorus]
+Turing complete, we are Turing complete,
+every computation in a heartbeat,
+Church and Turing on the same street,
+we are Turing complete.
+
+[Verse 2]
+Lambda terms and while-loops too,
+recursive functions, all are true,
+whatever you can compute by hand,
+the tape and the head will understand.
+
+[Pre-Chorus]
+So simple you could build it out of wood,
+and still it does what any machine could.
+
+[Chorus]
+Turing complete, we are Turing complete,
+every computation in a heartbeat,
+Church and Turing on the same street,
+we are Turing complete.
+
+[Bridge]
+And even you and me,
+somewhere in the memory,
+one tape, infinitely long,
+writing down this song.
+
+[Final Chorus]
+Turing complete, we are Turing complete,
+every computation in a heartbeat,
+Church and Turing on the same street,
+we are Turing complete.</description>
+    <content:encoded><![CDATA[<p>[Verse 1]<br>An endless tape, a little head,<br>it reads a symbol, writes instead,<br>it moves to the left, it moves to the right,<br>a single state in a single light.<br><br>[Pre-Chorus]<br>So simple you could build it out of wood,<br>and still it does what any machine could.<br><br>[Chorus]<br>Turing complete, we are Turing complete,<br>every computation in a heartbeat,<br>Church and Turing on the same street,<br>we are Turing complete.<br><br>[Verse 2]<br>Lambda terms and while-loops too,<br>recursive functions, all are true,<br>whatever you can compute by hand,<br>the tape and the head will understand.<br><br>[Pre-Chorus]<br>So simple you could build it out of wood,<br>and still it does what any machine could.<br><br>[Chorus]<br>Turing complete, we are Turing complete,<br>every computation in a heartbeat,<br>Church and Turing on the same street,<br>we are Turing complete.<br><br>[Bridge]<br>And even you and me,<br>somewhere in the memory,<br>one tape, infinitely long,<br>writing down this song.<br><br>[Final Chorus]<br>Turing complete, we are Turing complete,<br>every computation in a heartbeat,<br>Church and Turing on the same street,<br>we are Turing complete.</p>]]></content:encoded>
+    <enclosure url="https://davidsabel.github.io/computable-songs/songs/turing-complete.mp3" length="5521662" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-song-turing-complete</guid>
+    <pubDate>Mon, 28 Dec 2026 07:59:00 +0000</pubDate>
+    <itunes:image href="https://davidsabel.github.io/computable-songs/songs/turing-complete.jpg"/>
+    <itunes:episode>2</itunes:episode>
+    <itunes:duration>3:50</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>03. Lambda Calculus</title>
+    <description>[Verse 1]
+No numbers, no loops, no memory,
+just variables, wild and free,
+lambda x, a function made,
+apply it, and the game is played.
+
+[Pre-Chorus]
+Beta, reduce it, put the value in,
+alpha, rename it, it is the same again,
+eta, expand it, wrap it up in lambda,
+lambda x, f x, it is the same as f.
+
+[Chorus]
+Lambda calculus, only three rules,
+everything computable, made from these tools,
+Church and Turing, hand in hand,
+the simplest machine in the land.
+
+[Verse 2]
+True is a function, false is too,
+numbers are functions, through and through,
+reduce it this way, reduce it that,
+the normal form is where it is at.
+
+[Pre-Chorus]
+Omega spins, x applied to x,
+round and round, it never rests.
+
+[Chorus]
+Lambda calculus, only three rules,
+everything computable, made from these tools,
+Church and Turing, hand in hand,
+the simplest machine in the land.
+
+[Bridge]
+How can you call yourself with no name?
+Y, the fixpoint, plays the game,
+Y of f is f of Y of f,
+again, again, again.
+
+[Verse 3]
+And still it is not the smallest one,
+S and K and the work is done,
+I is S K K, you see,
+two little letters set you free.
+
+[Final Chorus]
+Lambda calculus, only three rules,
+from Lisp to Haskell, the root of the tools,
+Church and Turing, hand in hand,
+the simplest machine in the land.</description>
+    <content:encoded><![CDATA[<p>[Verse 1]<br>No numbers, no loops, no memory,<br>just variables, wild and free,<br>lambda x, a function made,<br>apply it, and the game is played.<br><br>[Pre-Chorus]<br>Beta, reduce it, put the value in,<br>alpha, rename it, it is the same again,<br>eta, expand it, wrap it up in lambda,<br>lambda x, f x, it is the same as f.<br><br>[Chorus]<br>Lambda calculus, only three rules,<br>everything computable, made from these tools,<br>Church and Turing, hand in hand,<br>the simplest machine in the land.<br><br>[Verse 2]<br>True is a function, false is too,<br>numbers are functions, through and through,<br>reduce it this way, reduce it that,<br>the normal form is where it is at.<br><br>[Pre-Chorus]<br>Omega spins, x applied to x,<br>round and round, it never rests.<br><br>[Chorus]<br>Lambda calculus, only three rules,<br>everything computable, made from these tools,<br>Church and Turing, hand in hand,<br>the simplest machine in the land.<br><br>[Bridge]<br>How can you call yourself with no name?<br>Y, the fixpoint, plays the game,<br>Y of f is f of Y of f,<br>again, again, again.<br><br>[Verse 3]<br>And still it is not the smallest one,<br>S and K and the work is done,<br>I is S K K, you see,<br>two little letters set you free.<br><br>[Final Chorus]<br>Lambda calculus, only three rules,<br>from Lisp to Haskell, the root of the tools,<br>Church and Turing, hand in hand,<br>the simplest machine in the land.</p>]]></content:encoded>
+    <enclosure url="https://davidsabel.github.io/computable-songs/songs/lambda-calculus.mp3" length="4802238" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-song-lambda-calculus</guid>
+    <pubDate>Mon, 28 Dec 2026 07:58:00 +0000</pubDate>
+    <itunes:image href="https://davidsabel.github.io/computable-songs/songs/lambda-calculus.jpg"/>
+    <itunes:episode>3</itunes:episode>
+    <itunes:duration>3:20</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>04. Contextual Equivalence</title>
+    <description>[Verse 1]
+Two programs written in a different way,
+one is clever, one is plain as day,
+how do I know that they mean the same?
+Not by the look, not by the name.
+
+[Pre-Chorus]
+Put them in a hole, in a context C,
+run them and watch what the outcome will be.
+
+[Chorus]
+Contextual equivalence,
+no context in the world can tell the difference,
+if one converges, so does the other,
+indistinguishable, one like the other.
+
+[Verse 2]
+For all contexts, that is the hardest part,
+infinitely many, where do I start?
+When the choice is free, nondeterministic,
+one convergence will not do the trick.
+
+[Pre-Chorus]
+May converge, there is a way that ends,
+must converge, on every path it ends,
+should converge, it can always reach the end,
+may, must and should, my three best friends.
+
+[Chorus]
+Contextual equivalence,
+no context in the world can tell the difference,
+if one converges, so does the other,
+indistinguishable, one like the other.
+
+[Bridge]
+Concurrent threads that race through the night,
+probabilities, a coin in flight,
+state and effects, wherever you go,
+the same idea, the same tableau.
+
+[Verse 3]
+Every optimization, every rewrite you dare,
+the compiler swaps the code, but do you care?
+If it is correct, it cannot be seen,
+equivalence is what we mean.
+
+[Final Chorus]
+Contextual equivalence,
+no context in the world can tell the difference,
+if one converges, so does the other,
+I cannot tell you apart, my program, my brother.</description>
+    <content:encoded><![CDATA[<p>[Verse 1]<br>Two programs written in a different way,<br>one is clever, one is plain as day,<br>how do I know that they mean the same?<br>Not by the look, not by the name.<br><br>[Pre-Chorus]<br>Put them in a hole, in a context C,<br>run them and watch what the outcome will be.<br><br>[Chorus]<br>Contextual equivalence,<br>no context in the world can tell the difference,<br>if one converges, so does the other,<br>indistinguishable, one like the other.<br><br>[Verse 2]<br>For all contexts, that is the hardest part,<br>infinitely many, where do I start?<br>When the choice is free, nondeterministic,<br>one convergence will not do the trick.<br><br>[Pre-Chorus]<br>May converge, there is a way that ends,<br>must converge, on every path it ends,<br>should converge, it can always reach the end,<br>may, must and should, my three best friends.<br><br>[Chorus]<br>Contextual equivalence,<br>no context in the world can tell the difference,<br>if one converges, so does the other,<br>indistinguishable, one like the other.<br><br>[Bridge]<br>Concurrent threads that race through the night,<br>probabilities, a coin in flight,<br>state and effects, wherever you go,<br>the same idea, the same tableau.<br><br>[Verse 3]<br>Every optimization, every rewrite you dare,<br>the compiler swaps the code, but do you care?<br>If it is correct, it cannot be seen,<br>equivalence is what we mean.<br><br>[Final Chorus]<br>Contextual equivalence,<br>no context in the world can tell the difference,<br>if one converges, so does the other,<br>I cannot tell you apart, my program, my brother.</p>]]></content:encoded>
+    <enclosure url="https://davidsabel.github.io/computable-songs/songs/contextual-equivalence.mp3" length="4802245" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-song-contextual-equivalence</guid>
+    <pubDate>Mon, 28 Dec 2026 07:57:00 +0000</pubDate>
+    <itunes:image href="https://davidsabel.github.io/computable-songs/songs/contextual-equivalence.jpg"/>
+    <itunes:episode>4</itunes:episode>
+    <itunes:duration>3:20</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>05. P versus NP</title>
+    <description>[Verse 1]
+I can check your answer in the blink of an eye,
+give me the certificate, I will tell you if you lie,
+but finding it myself, that is another game,
+exponential nights, and they all look the same.
+
+[Pre-Chorus]
+Easy to verify, hard to find,
+polynomial time is on my mind.
+
+[Chorus]
+P versus NP,
+is it hard or is it only hard for me?
+If you can check it, can you solve it too?
+Nobody knows, and I am still waiting for you.
+
+[Verse 2]
+Cook and Levin found the key,
+satisfiability, the first NP-complete,
+reduce it, reduce it, one problem to the next,
+the traveling salesman, the colouring, the rest.
+
+[Pre-Chorus]
+Solve one fast and you solve them all,
+one domino, and the whole world falls.
+
+[Chorus]
+P versus NP,
+is it hard or is it only hard for me?
+If you can check it, can you solve it too?
+Nobody knows, and I am still waiting for you.
+
+[Bridge]
+If P equals NP, the locks would break,
+every secret open, every key we make,
+a million-dollar question, and nobody can say,
+most of us believe they are different anyway.
+
+[Verse 3]
+So I asked the machines in the middle of the night,
+Claude and ChatGPT, will you get it right?
+Anthropic, OpenAI, all the GPUs ablaze,
+will you solve it once and for all in a couple of days?
+
+[Final Chorus]
+P versus NP,
+the answer is clear, but where is the proof for me?
+P is not NP, we all know it is true,
+but a proof is a proof, and it is still overdue.</description>
+    <content:encoded><![CDATA[<p>[Verse 1]<br>I can check your answer in the blink of an eye,<br>give me the certificate, I will tell you if you lie,<br>but finding it myself, that is another game,<br>exponential nights, and they all look the same.<br><br>[Pre-Chorus]<br>Easy to verify, hard to find,<br>polynomial time is on my mind.<br><br>[Chorus]<br>P versus NP,<br>is it hard or is it only hard for me?<br>If you can check it, can you solve it too?<br>Nobody knows, and I am still waiting for you.<br><br>[Verse 2]<br>Cook and Levin found the key,<br>satisfiability, the first NP-complete,<br>reduce it, reduce it, one problem to the next,<br>the traveling salesman, the colouring, the rest.<br><br>[Pre-Chorus]<br>Solve one fast and you solve them all,<br>one domino, and the whole world falls.<br><br>[Chorus]<br>P versus NP,<br>is it hard or is it only hard for me?<br>If you can check it, can you solve it too?<br>Nobody knows, and I am still waiting for you.<br><br>[Bridge]<br>If P equals NP, the locks would break,<br>every secret open, every key we make,<br>a million-dollar question, and nobody can say,<br>most of us believe they are different anyway.<br><br>[Verse 3]<br>So I asked the machines in the middle of the night,<br>Claude and ChatGPT, will you get it right?<br>Anthropic, OpenAI, all the GPUs ablaze,<br>will you solve it once and for all in a couple of days?<br><br>[Final Chorus]<br>P versus NP,<br>the answer is clear, but where is the proof for me?<br>P is not NP, we all know it is true,<br>but a proof is a proof, and it is still overdue.</p>]]></content:encoded>
+    <enclosure url="https://davidsabel.github.io/computable-songs/songs/p-versus-np.mp3" length="5041274" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-song-p-versus-np</guid>
+    <pubDate>Mon, 28 Dec 2026 07:56:00 +0000</pubDate>
+    <itunes:image href="https://davidsabel.github.io/computable-songs/songs/p-versus-np.jpg"/>
+    <itunes:episode>5</itunes:episode>
+    <itunes:duration>3:30</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>06. Invariant</title>
+    <description>[Verse 1]
+Before the loop begins, I know you&#x27;re there,
+a quiet truth I carry everywhere,
+through every turn, through every step I take,
+you hold, no matter what I change or break.
+
+[Pre-Chorus]
+The tests can only show I&#x27;m wrong,
+but you were proven all along.
+
+[Chorus]
+You are my invariant,
+you stay true through every loop,
+when the guard turns false at last,
+you&#x27;re still there to see me through,
+my invariant.
+
+[Verse 2]
+Precondition, P, the way we met,
+postcondition, Q, the end not yet,
+Hoare wrote it down in brackets on a page,
+a promise kept in every single stage.
+
+[Pre-Chorus]
+The tests can only show I&#x27;m wrong,
+but you were proven all along.
+
+[Chorus]
+You are my invariant,
+you stay true through every loop,
+when the guard turns false at last,
+you&#x27;re still there to see me through,
+my invariant.
+
+[Bridge]
+And if the loop should run forever,
+partial is the truth we hold,
+but I proved that we terminate,
+a variant decreasing as we grow old.
+
+[Final Chorus]
+You are my invariant,
+you stay true through every loop,
+when the guard turns false at last,
+you&#x27;re still there to see me through,
+my invariant.</description>
+    <content:encoded><![CDATA[<p>[Verse 1]<br>Before the loop begins, I know you're there,<br>a quiet truth I carry everywhere,<br>through every turn, through every step I take,<br>you hold, no matter what I change or break.<br><br>[Pre-Chorus]<br>The tests can only show I'm wrong,<br>but you were proven all along.<br><br>[Chorus]<br>You are my invariant,<br>you stay true through every loop,<br>when the guard turns false at last,<br>you're still there to see me through,<br>my invariant.<br><br>[Verse 2]<br>Precondition, P, the way we met,<br>postcondition, Q, the end not yet,<br>Hoare wrote it down in brackets on a page,<br>a promise kept in every single stage.<br><br>[Pre-Chorus]<br>The tests can only show I'm wrong,<br>but you were proven all along.<br><br>[Chorus]<br>You are my invariant,<br>you stay true through every loop,<br>when the guard turns false at last,<br>you're still there to see me through,<br>my invariant.<br><br>[Bridge]<br>And if the loop should run forever,<br>partial is the truth we hold,<br>but I proved that we terminate,<br>a variant decreasing as we grow old.<br><br>[Final Chorus]<br>You are my invariant,<br>you stay true through every loop,<br>when the guard turns false at last,<br>you're still there to see me through,<br>my invariant.</p>]]></content:encoded>
+    <enclosure url="https://davidsabel.github.io/computable-songs/songs/invariant.mp3" length="5041272" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-song-invariant</guid>
+    <pubDate>Mon, 28 Dec 2026 07:55:00 +0000</pubDate>
+    <itunes:image href="https://davidsabel.github.io/computable-songs/songs/invariant.jpg"/>
+    <itunes:episode>6</itunes:episode>
+    <itunes:duration>3:30</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>07. Recursion (Base Case)</title>
+    <description>[Verse 1]
+To understand recursion, first you need,
+to understand recursion, yes indeed,
+I called myself and I called myself again,
+a little smaller every time, my friend.
+
+[Pre-Chorus]
+Down, down, down the stack I go,
+how far down? I need to know!
+
+[Chorus]
+Give me a base case, baby,
+or I&#x27;ll fall forever, maybe,
+n equals one and then I&#x27;m home,
+base case, I&#x27;m not alone.
+
+[Verse 2]
+Induction says if it holds for n,
+it holds for n plus one, and then,
+start at one and climb the stair,
+the whole of N is standing there.
+
+[Pre-Chorus]
+Down, down, down the stack I go,
+how far down? I need to know!
+
+[Chorus]
+Give me a base case, baby,
+or I&#x27;ll fall forever, maybe,
+n equals one and then I&#x27;m home,
+base case, I&#x27;m not alone.
+
+[Bridge]
+Stack overflow, stack overflow,
+too many calls, and down we go,
+stack overflow, stack overflow,
+where&#x27;s my base case? Don&#x27;t you know?
+
+[Final Chorus]
+Give me a base case, baby,
+or I&#x27;ll fall forever, maybe,
+n equals one and then I&#x27;m home,
+base case, I&#x27;m not alone.</description>
+    <content:encoded><![CDATA[<p>[Verse 1]<br>To understand recursion, first you need,<br>to understand recursion, yes indeed,<br>I called myself and I called myself again,<br>a little smaller every time, my friend.<br><br>[Pre-Chorus]<br>Down, down, down the stack I go,<br>how far down? I need to know!<br><br>[Chorus]<br>Give me a base case, baby,<br>or I'll fall forever, maybe,<br>n equals one and then I'm home,<br>base case, I'm not alone.<br><br>[Verse 2]<br>Induction says if it holds for n,<br>it holds for n plus one, and then,<br>start at one and climb the stair,<br>the whole of N is standing there.<br><br>[Pre-Chorus]<br>Down, down, down the stack I go,<br>how far down? I need to know!<br><br>[Chorus]<br>Give me a base case, baby,<br>or I'll fall forever, maybe,<br>n equals one and then I'm home,<br>base case, I'm not alone.<br><br>[Bridge]<br>Stack overflow, stack overflow,<br>too many calls, and down we go,<br>stack overflow, stack overflow,<br>where's my base case? Don't you know?<br><br>[Final Chorus]<br>Give me a base case, baby,<br>or I'll fall forever, maybe,<br>n equals one and then I'm home,<br>base case, I'm not alone.</p>]]></content:encoded>
+    <enclosure url="https://davidsabel.github.io/computable-songs/songs/recursion-base-case.mp3" length="4801668" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-song-recursion-base-case</guid>
+    <pubDate>Mon, 28 Dec 2026 07:54:00 +0000</pubDate>
+    <itunes:image href="https://davidsabel.github.io/computable-songs/songs/recursion-base-case.jpg"/>
+    <itunes:episode>7</itunes:episode>
+    <itunes:duration>3:20</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>08. Undecidable Heart</title>
+    <description>[Verse 1]
+I built a system, clean and strong,
+axioms that couldn&#x27;t be wrong,
+then a sentence crept in through the door,
+it said: you&#x27;ll never prove me, nothing more.
+
+[Pre-Chorus]
+If you prove me, you&#x27;re a lie,
+if you can&#x27;t, then I am right.
+
+[Chorus]
+Undecidable heart,
+true but unprovable from the start,
+Gödel wrote it in the dark,
+there&#x27;s a truth beyond the mark,
+undecidable heart.
+
+[Verse 2]
+Add the sentence, make it new,
+another one will slip right through,
+no finite list of rules can hold,
+everything that&#x27;s true, I&#x27;m told.
+
+[Pre-Chorus]
+If you prove me, you&#x27;re a lie,
+if you can&#x27;t, then I am right.
+
+[Chorus]
+Undecidable heart,
+true but unprovable from the start,
+Gödel wrote it in the dark,
+there&#x27;s a truth beyond the mark,
+undecidable heart.
+
+[Bridge]
+And can the system say it&#x27;s sound?
+Not from inside, not from this ground,
+consistency, you cannot show,
+some things the heart can only know.
+
+[Final Chorus]
+Undecidable heart,
+true but unprovable from the start,
+Gödel wrote it in the dark,
+there&#x27;s a truth beyond the mark,
+undecidable heart.</description>
+    <content:encoded><![CDATA[<p>[Verse 1]<br>I built a system, clean and strong,<br>axioms that couldn't be wrong,<br>then a sentence crept in through the door,<br>it said: you'll never prove me, nothing more.<br><br>[Pre-Chorus]<br>If you prove me, you're a lie,<br>if you can't, then I am right.<br><br>[Chorus]<br>Undecidable heart,<br>true but unprovable from the start,<br>Gödel wrote it in the dark,<br>there's a truth beyond the mark,<br>undecidable heart.<br><br>[Verse 2]<br>Add the sentence, make it new,<br>another one will slip right through,<br>no finite list of rules can hold,<br>everything that's true, I'm told.<br><br>[Pre-Chorus]<br>If you prove me, you're a lie,<br>if you can't, then I am right.<br><br>[Chorus]<br>Undecidable heart,<br>true but unprovable from the start,<br>Gödel wrote it in the dark,<br>there's a truth beyond the mark,<br>undecidable heart.<br><br>[Bridge]<br>And can the system say it's sound?<br>Not from inside, not from this ground,<br>consistency, you cannot show,<br>some things the heart can only know.<br><br>[Final Chorus]<br>Undecidable heart,<br>true but unprovable from the start,<br>Gödel wrote it in the dark,<br>there's a truth beyond the mark,<br>undecidable heart.</p>]]></content:encoded>
+    <enclosure url="https://davidsabel.github.io/computable-songs/songs/undecidable-heart.mp3" length="9152192" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-song-undecidable-heart</guid>
+    <pubDate>Mon, 28 Dec 2026 07:53:00 +0000</pubDate>
+    <itunes:image href="https://davidsabel.github.io/computable-songs/songs/undecidable-heart.jpg"/>
+    <itunes:episode>8</itunes:episode>
+    <itunes:duration>6:21</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>09. Garbage Collector</title>
+    <description>[Verse 1]
+You left your things all over my heap,
+old pointers to promises you didn&#x27;t keep,
+nobody&#x27;s referencing you anymore,
+so here I come, I&#x27;m knocking on your door.
+
+[Pre-Chorus]
+Mark, mark, mark the ones I still need,
+sweep, sweep, sweep away the rest.
+
+[Chorus]
+I&#x27;m the garbage collector,
+I take what nobody wants,
+the memories unreachable,
+the objects and the haunts,
+let it go, let it go, I&#x27;m the garbage collector.
+
+[Verse 2]
+Two old lovers in a cycle stuck,
+pointing at each other, out of luck,
+counting references will never set them free,
+but tracing from the roots, they&#x27;re gone for me.
+
+[Pre-Chorus]
+Mark, mark, mark the ones I still need,
+sweep, sweep, sweep away the rest.
+
+[Chorus]
+I&#x27;m the garbage collector,
+I take what nobody wants,
+the memories unreachable,
+the objects and the haunts,
+let it go, let it go, I&#x27;m the garbage collector.
+
+[Bridge]
+Stop the world, just for a while,
+I&#x27;ll clean it up, I&#x27;ll make you smile,
+and if I pause, forgive me, dear,
+some things we just can&#x27;t keep in here.
+
+[Final Chorus]
+I&#x27;m the garbage collector,
+I take what nobody wants,
+the memories unreachable,
+the objects and the haunts,
+let it go, let it go, I&#x27;m the garbage collector.</description>
+    <content:encoded><![CDATA[<p>[Verse 1]<br>You left your things all over my heap,<br>old pointers to promises you didn't keep,<br>nobody's referencing you anymore,<br>so here I come, I'm knocking on your door.<br><br>[Pre-Chorus]<br>Mark, mark, mark the ones I still need,<br>sweep, sweep, sweep away the rest.<br><br>[Chorus]<br>I'm the garbage collector,<br>I take what nobody wants,<br>the memories unreachable,<br>the objects and the haunts,<br>let it go, let it go, I'm the garbage collector.<br><br>[Verse 2]<br>Two old lovers in a cycle stuck,<br>pointing at each other, out of luck,<br>counting references will never set them free,<br>but tracing from the roots, they're gone for me.<br><br>[Pre-Chorus]<br>Mark, mark, mark the ones I still need,<br>sweep, sweep, sweep away the rest.<br><br>[Chorus]<br>I'm the garbage collector,<br>I take what nobody wants,<br>the memories unreachable,<br>the objects and the haunts,<br>let it go, let it go, I'm the garbage collector.<br><br>[Bridge]<br>Stop the world, just for a while,<br>I'll clean it up, I'll make you smile,<br>and if I pause, forgive me, dear,<br>some things we just can't keep in here.<br><br>[Final Chorus]<br>I'm the garbage collector,<br>I take what nobody wants,<br>the memories unreachable,<br>the objects and the haunts,<br>let it go, let it go, I'm the garbage collector.</p>]]></content:encoded>
+    <enclosure url="https://davidsabel.github.io/computable-songs/songs/garbage-collector.mp3" length="5041280" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-song-garbage-collector</guid>
+    <pubDate>Mon, 28 Dec 2026 07:52:00 +0000</pubDate>
+    <itunes:image href="https://davidsabel.github.io/computable-songs/songs/garbage-collector.jpg"/>
+    <itunes:episode>9</itunes:episode>
+    <itunes:duration>3:30</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>10. Did We Code Ourselves Away?</title>
+    <description>[Verse 1]
+It starts with a thought on a napkin at night,
+a world in my head that I cannot get right,
+I draw it in boxes, I draw it in states,
+I give it a shape before it is too late.
+
+[Pre-Chorus]
+And we taught the machines how to think,
+now they are writing faster than we blink.
+
+[Chorus]
+Did we code ourselves away?
+Built the thing that takes our place?
+They say we are the last computer scientists,
+but we do not believe it, we still exist.
+
+[Verse 2]
+Agents that plan and agents that try,
+a thousand lines in the blink of an eye,
+they speak like they know, they sound so sure,
+but nobody asks what the answers are for.
+
+[Pre-Chorus]
+And the screen glows blue on my tired face,
+is there anything left that we cannot replace?
+
+[Chorus]
+Did we code ourselves away?
+Built the thing that takes our place?
+They say we are the last computer scientists,
+but we do not believe it, we still exist.
+
+[Bridge]
+Who will ask the question why?
+Who can tell the truth from a lie?
+A proof in the dark, a light in the code,
+verified, verified, all the way home.
+
+[Final Chorus]
+We did not code ourselves away,
+we are the ones who know what is true today,
+we are not the last computer scientists,
+we do not believe it, we still exist.</description>
+    <content:encoded><![CDATA[<p>[Verse 1]<br>It starts with a thought on a napkin at night,<br>a world in my head that I cannot get right,<br>I draw it in boxes, I draw it in states,<br>I give it a shape before it is too late.<br><br>[Pre-Chorus]<br>And we taught the machines how to think,<br>now they are writing faster than we blink.<br><br>[Chorus]<br>Did we code ourselves away?<br>Built the thing that takes our place?<br>They say we are the last computer scientists,<br>but we do not believe it, we still exist.<br><br>[Verse 2]<br>Agents that plan and agents that try,<br>a thousand lines in the blink of an eye,<br>they speak like they know, they sound so sure,<br>but nobody asks what the answers are for.<br><br>[Pre-Chorus]<br>And the screen glows blue on my tired face,<br>is there anything left that we cannot replace?<br><br>[Chorus]<br>Did we code ourselves away?<br>Built the thing that takes our place?<br>They say we are the last computer scientists,<br>but we do not believe it, we still exist.<br><br>[Bridge]<br>Who will ask the question why?<br>Who can tell the truth from a lie?<br>A proof in the dark, a light in the code,<br>verified, verified, all the way home.<br><br>[Final Chorus]<br>We did not code ourselves away,<br>we are the ones who know what is true today,<br>we are not the last computer scientists,<br>we do not believe it, we still exist.</p>]]></content:encoded>
+    <enclosure url="https://davidsabel.github.io/computable-songs/songs/did-we-code-ourselves-away.mp3" length="4177291" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-song-did-we-code-ourselves-away</guid>
+    <pubDate>Mon, 28 Dec 2026 07:51:00 +0000</pubDate>
+    <itunes:image href="https://davidsabel.github.io/computable-songs/songs/did-we-code-ourselves-away.jpg"/>
+    <itunes:episode>10</itunes:episode>
+    <itunes:duration>2:54</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>11. Hello, World (Reprise)</title>
+    <description>[Verse]
+Hello, world, it&#x27;s me again,
+the very first line I ever penned,
+a cursor blinking in the night,
+two words, and everything was bright.
+
+[Chorus]
+Hello, world, hello, world,
+after all the proofs and code,
+hello, world, hello, world,
+I&#x27;m still walking down this road.
+
+[Outro]
+Hello, world,
+goodbye, world,
+hello.</description>
+    <content:encoded><![CDATA[<p>[Verse]<br>Hello, world, it's me again,<br>the very first line I ever penned,<br>a cursor blinking in the night,<br>two words, and everything was bright.<br><br>[Chorus]<br>Hello, world, hello, world,<br>after all the proofs and code,<br>hello, world, hello, world,<br>I'm still walking down this road.<br><br>[Outro]<br>Hello, world,<br>goodbye, world,<br>hello.</p>]]></content:encoded>
+    <enclosure url="https://davidsabel.github.io/computable-songs/songs/hello-world-reprise.mp3" length="2641670" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-song-hello-world-reprise</guid>
+    <pubDate>Mon, 28 Dec 2026 07:50:00 +0000</pubDate>
+    <itunes:image href="https://davidsabel.github.io/computable-songs/songs/hello-world-reprise.jpg"/>
+    <itunes:episode>11</itunes:episode>
+    <itunes:duration>1:50</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>

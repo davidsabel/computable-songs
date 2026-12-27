@@ -46,6 +46,10 @@ open("feed.xml", "w").write(f"""<?xml version="1.0" encoding="UTF-8"?>
 </channel>
 </rss>
 """)
+import json
+SONGS = json.load(open("songs_liste.json", encoding="utf8")) if os.path.exists("songs_liste.json") else []
+songliste = "".join(f"""<div class="song"><img src="{x['jpg']}" alt=""><div class="sd"><b>{x['nr']:02d}. {e(x['titel'])}</b> <small>{x['dauer']}</small>
+<audio controls preload="none" src="{x['mp3']}"></audio><details><summary>Liedtext</summary><pre>{e(x['text'])}</pre></details></div></div>""" for x in SONGS)
 liste = "".join(f"""<article><h2>{e(t)}</h2><p>{e(b)}</p><audio controls preload="none" src="{f}"></audio><div class="tempo">Tempo: <button data-r="1" class="an">1×</button><button data-r="1.25">1,25×</button><button data-r="1.5">1,5×</button><button data-r="2">2×</button></div></article>"""
                 for f, t, b, d in reversed(FOLGEN))
 open("index.html", "w").write(f"""<!DOCTYPE html>
@@ -58,6 +62,7 @@ header img{{width:220px;border-radius:16px;box-shadow:0 8px 30px #0008}} h1{{mar
 article{{background:#ffffff12;border-radius:14px;padding:16px 20px;margin:20px 0}} audio{{width:100%}}
 .feed{{background:#ffffff1a;padding:10px 14px;border-radius:10px;font-family:monospace;word-break:break-all}}
 small{{color:#aab}}
+.song{{display:flex;gap:16px;align-items:flex-start;background:#ffffff0d;border-radius:12px;padding:12px;margin:12px 0}} .song img{{width:110px;border-radius:8px}} .sd{{flex:1}} .sd audio{{margin:6px 0}} pre{{white-space:pre-wrap;font-family:inherit;color:#ccc;font-size:.92em}} summary{{cursor:pointer;color:#ff6b6b}} h2#songs{{margin-top:40px}}
 .tempo{{margin-top:8px;color:#bbb;font-size:.9em}} .tempo button{{margin-left:6px;background:#2a2a2a;color:#eee;border:1px solid #555;border-radius:8px;padding:4px 10px;cursor:pointer}} .tempo button.an{{background:#c62828;border-color:#e53935}}
 </style></head><body><main>
 <header><img src="cover.jpg" alt="Cover: CS – Computable Songs"><div><h1>Computable Songs</h1><p>Vertonte Informatik</p></div></header>
@@ -65,6 +70,10 @@ small{{color:#aab}}
 <p><b>Abonnieren:</b> In einer Podcast-App (z.&nbsp;B. AntennaPod, Pocket Casts, Apple Podcasts) „Podcast per URL hinzufügen“ wählen und diese Adresse eintragen:</p>
 <p class="feed">{BASIS}feed.xml</p>
 {liste}
+<h2 id="songs">Die Songs: Corollary – „Prototype“</h2>
+<p>Alle Songs aus dem Podcast ohne Gespräch, als eigener Feed zum Abonnieren:</p>
+<p class="feed">{BASIS}songs.xml</p>
+{songliste}
 <p><small>{e(HINWEIS)}</small></p>
 <p><small><a href="https://davidsabel.de">Impressum &amp; Datenschutz: davidsabel.de</a></small></p>
 </main><script>
