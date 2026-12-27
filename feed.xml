@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Computable Songs – Vertonte Informatik</title>
+  <link>https://davidsabel.github.io/computable-songs/</link>
+  <atom:link href="https://davidsabel.github.io/computable-songs/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>de</language>
+  <description>Informatik zum Hören: LEMMA, der Droide aus dem Droid Examiner, bespricht mit Studis je ein Thema der Informatik – vom Halteproblem bis zum Lambda-Kalkül. Am Ende jeder Folge läuft der passende Song. Stimmen und Musik sind KI-generiert: Sprache mit Chatterbox (Resemble AI, MIT), Stimmvorlagen aus Multilingual LibriSpeech (CC-BY 4.0), Musik mit ACE-Step (Apache 2.0). Idee, Texte und Arrangement: David Sabel mit Claude.</description>
+  <itunes:author>David Sabel</itunes:author>
+  <itunes:image href="https://davidsabel.github.io/computable-songs/cover.jpg"/>
+  <image><url>https://davidsabel.github.io/computable-songs/cover.jpg</url><title>Computable Songs – Vertonte Informatik</title><link>https://davidsabel.github.io/computable-songs/</link></image>
+  <itunes:category text="Education"/>
+  <itunes:explicit>false</itunes:explicit>
+  <item>
+    <title>Folge 1: The Halting Song</title>
+    <description>LEMMA und Elif sprechen über das Halteproblem: Warum es kein Programm geben kann, das für jedes Programm entscheidet, ob es anhält – mit Diagonalargument Schritt für Schritt. Danach: „The Halting Song“.</description>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_01_halting.mp3" length="6691244" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_01_halting.mp3</guid>
+    <pubDate>Sun, 27 Dec 2026 20:00:00 +0000</pubDate>
+    <itunes:duration>6:58</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
