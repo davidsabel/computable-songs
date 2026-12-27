@@ -14,8 +14,8 @@
   <item>
     <title>Folge 1: The Halting Song</title>
     <description>Die erste Folge: LEMMA stellt den Podcast vor und spricht mit Elif über das Halteproblem – von Hilberts Entscheidungsproblem und Turings Aufsatz von 1936 über das Diagonalargument bis zu Praxis, Semi-Entscheidbarkeit, KI und Quantencomputern. Danach: „The Halting Song“.</description>
-    <enclosure url="https://davidsabel.github.io/computable-songs/folge_01_halting.mp3" length="16399916" type="audio/mpeg"/>
-    <guid isPermaLink="false">computable-songs-folge_01_halting.mp3</guid>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_01_halting_v2.mp3" length="16399916" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_01_halting_v2.mp3</guid>
     <pubDate>Sun, 27 Dec 2026 20:00:00 +0000</pubDate>
     <itunes:duration>17:04</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
