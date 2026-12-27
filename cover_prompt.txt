@@ -1,0 +1,9 @@
+Square podcast cover art, 3000x3000 px, for a podcast called "Computable Songs" with the subtitle "Vertonte Informatik".
+
+No robots, no characters, no people's faces. Motif: an old computer keyboard lying on an empty, dark stage, lit by one hard spotlight from above. Some keys are pressed down, and from these keys rise thin neon sound waves and musical notes, as if the keyboard were a musical instrument. Mixed into the notes: computer science symbols – λ, ∀, 0 and 1, curly braces, a small state diagram with circles and arrows, and the tape of a Turing machine winding like a ribbon. In the dark background, barely visible, the silhouette of an electric guitar leaning against an amplifier.
+
+Style and colours: moody black-and-white photograph look with heavy film grain and deep shadows, lots of dark empty space. Only ONE accent colour: the computer science symbols, the sound waves and the "CS" glow in a single strong red. No purple, no blue, no other colours. Stark, minimal, slightly raw and melancholic, like an alternative rock record sleeve from the late 1990s.
+
+Typography: clean, sharp, minimal sans-serif. Large "CS" in the upper left in red, as the dominant logo. At the bottom, centered: "Computable Songs" in white, below it smaller "Vertonte Informatik" in light grey. Text must be spelled exactly like this, crisp and readable even as a small thumbnail.
+
+No other text, no logos, no brand names. High contrast, clear composition that still works at 300x300 px.

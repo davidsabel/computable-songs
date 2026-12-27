@@ -5,7 +5,7 @@
   <link>https://davidsabel.github.io/computable-songs/</link>
   <atom:link href="https://davidsabel.github.io/computable-songs/feed.xml" rel="self" type="application/rss+xml"/>
   <language>de</language>
-  <description>Informatik zum Hören: LEMMA, der Droide aus dem Droid Examiner, bespricht mit Studis je ein Thema der Informatik – vom Halteproblem bis zum Lambda-Kalkül. Am Ende jeder Folge läuft der passende Song. Stimmen und Musik sind KI-generiert: Sprache mit Chatterbox (Resemble AI, MIT), Stimmvorlagen aus Multilingual LibriSpeech (CC-BY 4.0), Musik mit ACE-Step (Apache 2.0). Idee, Texte und Arrangement: David Sabel mit Claude.</description>
+  <description>Informatik zum Hören: LEMMA bespricht mit Gästen je ein Thema der Informatik – vom Halteproblem bis zum Lambda-Kalkül. Am Ende jeder Folge läuft der passende Song, gespielt von LEMMAs Band Corollary, musikalisch vom Britpop angehaucht. Stimmen und Musik sind KI-generiert: Sprache mit Qwen3-TTS (Alibaba, Apache 2.0), die Stimmen von LEMMA und den Gästen sind aus Textbeschreibungen entworfen und gehören keiner echten Person. Musik mit ACE-Step (Apache 2.0), gespielt von der fiktiven Band Corollary. Idee, Texte und Arrangement: David Sabel mit Claude.</description>
   <itunes:author>David Sabel</itunes:author>
   <itunes:image href="https://davidsabel.github.io/computable-songs/cover.jpg"/>
   <image><url>https://davidsabel.github.io/computable-songs/cover.jpg</url><title>Computable Songs – Vertonte Informatik</title><link>https://davidsabel.github.io/computable-songs/</link></image>
@@ -13,11 +13,11 @@
   <itunes:explicit>false</itunes:explicit>
   <item>
     <title>Folge 1: The Halting Song</title>
-    <description>LEMMA und Elif sprechen über das Halteproblem: Warum es kein Programm geben kann, das für jedes Programm entscheidet, ob es anhält – mit Diagonalargument Schritt für Schritt. Danach: „The Halting Song“.</description>
-    <enclosure url="https://davidsabel.github.io/computable-songs/folge_01_halting.mp3" length="6691244" type="audio/mpeg"/>
+    <description>Die erste Folge: LEMMA stellt den Podcast vor und spricht mit Elif über das Halteproblem – von Hilberts Entscheidungsproblem und Turings Aufsatz von 1936 über das Diagonalargument bis zu Praxis, Semi-Entscheidbarkeit, KI und Quantencomputern. Danach: „The Halting Song“.</description>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_01_halting.mp3" length="16399916" type="audio/mpeg"/>
     <guid isPermaLink="false">computable-songs-folge_01_halting.mp3</guid>
     <pubDate>Sun, 27 Dec 2026 20:00:00 +0000</pubDate>
-    <itunes:duration>6:58</itunes:duration>
+    <itunes:duration>17:04</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>

@@ -4,15 +4,16 @@ from email.utils import format_datetime
 from datetime import datetime, timezone
 BASIS = "https://davidsabel.github.io/computable-songs/"
 TITEL = "Computable Songs – Vertonte Informatik"
-BESCHR = ("Informatik zum Hören: LEMMA, der Droide aus dem Droid Examiner, bespricht mit Studis je ein Thema "
-          "der Informatik – vom Halteproblem bis zum Lambda-Kalkül. Am Ende jeder Folge läuft der passende Song.")
-HINWEIS = ("Stimmen und Musik sind KI-generiert: Sprache mit Chatterbox (Resemble AI, MIT), Stimmvorlagen aus "
-           "Multilingual LibriSpeech (CC-BY 4.0), Musik mit ACE-Step (Apache 2.0). Idee, Texte und Arrangement: "
-           "David Sabel mit Claude.")
+BESCHR = ("Informatik zum Hören: LEMMA bespricht mit Gästen je ein Thema "
+          "der Informatik – vom Halteproblem bis zum Lambda-Kalkül. Am Ende jeder Folge läuft der passende Song, gespielt von LEMMAs Band Corollary, musikalisch vom Britpop angehaucht.")
+HINWEIS = ("Stimmen und Musik sind KI-generiert: Sprache mit Qwen3-TTS (Alibaba, Apache 2.0), die Stimmen von LEMMA "
+           "und den Gästen sind aus Textbeschreibungen entworfen und gehören keiner echten Person. Musik mit ACE-Step "
+           "(Apache 2.0), gespielt von der fiktiven Band Corollary. Idee, Texte und Arrangement: David Sabel mit Claude.")
 FOLGEN = [  # (Datei, Titel, Beschreibung, Datum)
     ("folge_01_halting.mp3", "Folge 1: The Halting Song",
-     "LEMMA und Elif sprechen über das Halteproblem: Warum es kein Programm geben kann, das für jedes Programm "
-     "entscheidet, ob es anhält – mit Diagonalargument Schritt für Schritt. Danach: „The Halting Song“.",
+     "Die erste Folge: LEMMA stellt den Podcast vor und spricht mit Elif über das Halteproblem – von Hilberts "
+     "Entscheidungsproblem und Turings Aufsatz von 1936 über das Diagonalargument bis zu Praxis, Semi-Entscheidbarkeit, "
+     "KI und Quantencomputern. Danach: „The Halting Song“.",
      datetime(2026, 12, 27, 20, 0, tzinfo=timezone.utc)),
 ]
 def dauer(p):
@@ -51,9 +52,9 @@ open("index.html", "w").write(f"""<!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(TITEL)}</title><link rel="icon" href="favicon.png"><link rel="alternate" type="application/rss+xml" href="feed.xml">
 <style>
-body{{margin:0;font-family:system-ui,sans-serif;background:linear-gradient(#0c1228,#341a5a);color:#eef;min-height:100vh}}
+body{{margin:0;font-family:system-ui,sans-serif;background:#0b0b0b;color:#eef;min-height:100vh}}
 main{{max-width:760px;margin:auto;padding:24px}} header{{display:flex;gap:24px;align-items:center;flex-wrap:wrap}}
-header img{{width:220px;border-radius:16px;box-shadow:0 8px 30px #0008}} h1{{margin:0 0 8px}} a{{color:#8cf}}
+header img{{width:220px;border-radius:16px;box-shadow:0 8px 30px #0008}} h1{{margin:0 0 8px}} a{{color:#ff4b4b}}
 article{{background:#ffffff12;border-radius:14px;padding:16px 20px;margin:20px 0}} audio{{width:100%}}
 .feed{{background:#ffffff1a;padding:10px 14px;border-radius:10px;font-family:monospace;word-break:break-all}}
 small{{color:#aab}}
