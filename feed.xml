@@ -12,12 +12,111 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Folge 12: Hello, World (Reprise)</title>
+    <description>Das Staffelfinale: LEMMA und Elif blicken auf alle Folgen zurück – und auf das allererste Programm. Danach: „Hello, World“.</description>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_12_hello.mp3" length="6223916" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_12_hello.mp3</guid>
+    <pubDate>Mon, 28 Dec 2026 22:00:00 +0000</pubDate>
+    <itunes:duration>6:28</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Folge 11: Did We Code Ourselves Away?</title>
+    <description>LEMMA mit Elif, Kofi und Mei über künstliche Intelligenz: vom Turing-Test über ELIZA bis zu heutigen Sprachmodellen, den Grenzen des Berechenbaren und der Zukunft der Informatik. Danach: „Did We Code Ourselves Away?“.</description>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_11_ki.mp3" length="9892268" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_11_ki.mp3</guid>
+    <pubDate>Mon, 28 Dec 2026 21:00:00 +0000</pubDate>
+    <itunes:duration>10:18</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Folge 10: Garbage Collector</title>
+    <description>LEMMA und Mia über Speicherverwaltung: Speicherlecks, Mark and Sweep, Referenzzählen, Generationen und Speichersicherheit. Danach das Trennungslied „Garbage Collector“.</description>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_10_garbage.mp3" length="10481324" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_10_garbage.mp3</guid>
+    <pubDate>Mon, 28 Dec 2026 20:00:00 +0000</pubDate>
+    <itunes:duration>10:55</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Folge 9: Undecidable Heart</title>
+    <description>LEMMA und Alex über Kurt Gödel, die Unvollständigkeitssätze, wahre aber unbeweisbare Aussagen und den Zusammenhang mit dem Halteproblem. Danach: „Undecidable Heart“.</description>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_09_goedel.mp3" length="13537964" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_09_goedel.mp3</guid>
+    <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+    <itunes:duration>14:06</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Folge 8: Recursion (Base Case)</title>
+    <description>LEMMA und Kim über Rekursion, Basisfall, Stack Overflow, vollständige Induktion, die Türme von Hanoi und dynamische Programmierung. Danach: „Recursion“.</description>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_08_recursion.mp3" length="9961388" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_08_recursion.mp3</guid>
+    <pubDate>Mon, 28 Dec 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>10:22</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Folge 7: Invariant</title>
+    <description>LEMMA und Lea über Schleifeninvarianten, Hoare-Logik, partielle und totale Korrektheit und warum Testen allein nicht reicht. Danach das Liebeslied „Invariant“.</description>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_07_invariant.mp3" length="10676780" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_07_invariant.mp3</guid>
+    <pubDate>Mon, 28 Dec 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>11:07</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Folge 6: P versus NP</title>
+    <description>LEMMA und Sam über das berühmteste offene Problem der Informatik: P, NP, NP-Vollständigkeit, und was man in der Praxis mit schweren Problemen macht. Danach: „P versus NP“.</description>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_06_pnp.mp3" length="12466604" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_06_pnp.mp3</guid>
+    <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
+    <itunes:duration>12:59</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Folge 5: Functional Programming Ballad</title>
+    <description>LEMMA und Ben über funktionale Programmierung: reine Funktionen, Haskell, Rekursion statt Schleifen und warum das heute überall auftaucht. Danach: die Ballade.</description>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_05_fp.mp3" length="11440172" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_05_fp.mp3</guid>
+    <pubDate>Mon, 28 Dec 2026 15:00:00 +0000</pubDate>
+    <itunes:duration>11:54</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Folge 4: Contextual Equivalence</title>
+    <description>LEMMA und Robin über die Frage, wann zwei Programme wirklich gleich sind: Kontexte, Beobachtungen, Nichtdeterminismus und Compiler. Danach: „Contextual Equivalence“.</description>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_04_kontext.mp3" length="12660908" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_04_kontext.mp3</guid>
+    <pubDate>Mon, 28 Dec 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>13:11</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Folge 3: Lambda Calculus</title>
+    <description>LEMMA und Mei über Alonzo Church, den Lambda-Kalkül, Beta-Reduktion und warum Funktionen allein schon alles berechnen können. Danach: „Lambda Calculus“.</description>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_03_lambda.mp3" length="12965036" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_03_lambda.mp3</guid>
+    <pubDate>Mon, 28 Dec 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>13:30</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Folge 2: Turing Complete</title>
+    <description>LEMMA und Kofi über die Turingmaschine, die universelle Maschine, die Church-Turing-These und warum fast jede Programmiersprache – und manches Spiel – Turing-mächtig ist. Danach: „Turing Complete“.</description>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_02_turing.mp3" length="13162028" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_02_turing.mp3</guid>
+    <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>13:42</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Folge 1: The Halting Song</title>
     <description>Die erste Folge: LEMMA stellt den Podcast vor und spricht mit Elif über das Halteproblem – von Hilberts Entscheidungsproblem und Turings Aufsatz von 1936 über das Diagonalargument bis zu Praxis, Semi-Entscheidbarkeit, KI und Quantencomputern. Danach: „The Halting Song“.</description>
-    <enclosure url="https://davidsabel.github.io/computable-songs/folge_01_halting_v4.mp3" length="16518572" type="audio/mpeg"/>
-    <guid isPermaLink="false">computable-songs-folge_01_halting_v4.mp3</guid>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_01_halting_v5.mp3" length="16502060" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_01_halting_v5.mp3</guid>
     <pubDate>Sun, 27 Dec 2026 20:00:00 +0000</pubDate>
-    <itunes:duration>17:12</itunes:duration>
+    <itunes:duration>17:11</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>

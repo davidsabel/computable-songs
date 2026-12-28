@@ -9,12 +9,45 @@ BESCHR = ("Informatik zum Hören: LEMMA bespricht mit Gästen je ein Thema "
 HINWEIS = ("Stimmen und Musik sind KI-generiert: Sprache mit Qwen3-TTS (Alibaba, Apache 2.0), die Stimmen von LEMMA "
            "und den Gästen sind aus Textbeschreibungen entworfen und gehören keiner echten Person. Musik mit ACE-Step "
            "(Apache 2.0), gespielt von der fiktiven Band Corollary. Idee, Texte und Arrangement: David Sabel mit Claude.")
+D = lambda tag, h: datetime(2026, 12, tag, h, 0, tzinfo=timezone.utc)
 FOLGEN = [  # (Datei, Titel, Beschreibung, Datum)
-    ("folge_01_halting_v4.mp3", "Folge 1: The Halting Song",
+    ("folge_01_halting_v5.mp3", "Folge 1: The Halting Song",
      "Die erste Folge: LEMMA stellt den Podcast vor und spricht mit Elif über das Halteproblem – von Hilberts "
      "Entscheidungsproblem und Turings Aufsatz von 1936 über das Diagonalargument bis zu Praxis, Semi-Entscheidbarkeit, "
-     "KI und Quantencomputern. Danach: „The Halting Song“.",
-     datetime(2026, 12, 27, 20, 0, tzinfo=timezone.utc)),
+     "KI und Quantencomputern. Danach: „The Halting Song“.", D(27, 20)),
+    ("folge_02_turing.mp3", "Folge 2: Turing Complete",
+     "LEMMA und Kofi über die Turingmaschine, die universelle Maschine, die Church-Turing-These und warum fast jede "
+     "Programmiersprache – und manches Spiel – Turing-mächtig ist. Danach: „Turing Complete“.", D(28, 12)),
+    ("folge_03_lambda.mp3", "Folge 3: Lambda Calculus",
+     "LEMMA und Mei über Alonzo Church, den Lambda-Kalkül, Beta-Reduktion und warum Funktionen allein schon "
+     "alles berechnen können. Danach: „Lambda Calculus“.", D(28, 13)),
+    ("folge_04_kontext.mp3", "Folge 4: Contextual Equivalence",
+     "LEMMA und Robin über die Frage, wann zwei Programme wirklich gleich sind: Kontexte, Beobachtungen, "
+     "Nichtdeterminismus und Compiler. Danach: „Contextual Equivalence“.", D(28, 14)),
+    ("folge_05_fp.mp3", "Folge 5: Functional Programming Ballad",
+     "LEMMA und Ben über funktionale Programmierung: reine Funktionen, Haskell, Rekursion statt "
+     "Schleifen und warum das heute überall auftaucht. Danach: die Ballade.", D(28, 15)),
+    ("folge_06_pnp.mp3", "Folge 6: P versus NP",
+     "LEMMA und Sam über das berühmteste offene Problem der Informatik: P, NP, NP-Vollständigkeit, "
+     "und was man in der Praxis mit schweren Problemen macht. Danach: „P versus NP“.", D(28, 16)),
+    ("folge_07_invariant.mp3", "Folge 7: Invariant",
+     "LEMMA und Lea über Schleifeninvarianten, Hoare-Logik, partielle und totale Korrektheit und warum Testen "
+     "allein nicht reicht. Danach das Liebeslied „Invariant“.", D(28, 17)),
+    ("folge_08_recursion.mp3", "Folge 8: Recursion (Base Case)",
+     "LEMMA und Kim über Rekursion, Basisfall, Stack Overflow, vollständige Induktion, die Türme von Hanoi und "
+     "dynamische Programmierung. Danach: „Recursion“.", D(28, 18)),
+    ("folge_09_goedel.mp3", "Folge 9: Undecidable Heart",
+     "LEMMA und Alex über Kurt Gödel, die Unvollständigkeitssätze, wahre aber unbeweisbare Aussagen und den "
+     "Zusammenhang mit dem Halteproblem. Danach: „Undecidable Heart“.", D(28, 19)),
+    ("folge_10_garbage.mp3", "Folge 10: Garbage Collector",
+     "LEMMA und Mia über Speicherverwaltung: Speicherlecks, Mark and Sweep, Referenzzählen, Generationen und "
+     "Speichersicherheit. Danach das Trennungslied „Garbage Collector“.", D(28, 20)),
+    ("folge_11_ki.mp3", "Folge 11: Did We Code Ourselves Away?",
+     "LEMMA mit Elif, Kofi und Mei über künstliche Intelligenz: vom Turing-Test über ELIZA bis zu heutigen "
+     "Sprachmodellen, den Grenzen des Berechenbaren und der Zukunft der Informatik. Danach: „Did We Code Ourselves Away?“.", D(28, 21)),
+    ("folge_12_hello.mp3", "Folge 12: Hello, World (Reprise)",
+     "Das Staffelfinale: LEMMA und Elif blicken auf alle Folgen zurück – und auf das allererste Programm. "
+     "Danach: „Hello, World“.", D(28, 22)),
 ]
 def dauer(p):
     s = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
