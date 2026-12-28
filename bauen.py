@@ -27,13 +27,13 @@ FOLGEN = [  # (Datei, Titel, Beschreibung, Datum)
     ("folge_05_fp_v2.mp3", "Folge 5: Functional Programming Ballad",
      "LEMMA und Ben über funktionale Programmierung: reine Funktionen, Haskell, Rekursion statt "
      "Schleifen und warum das heute überall auftaucht. Danach: die Ballade.", D(28, 15)),
-    ("folge_06_pnp.mp3", "Folge 6: P versus NP",
+    ("folge_06_pnp_v2.mp3", "Folge 6: P versus NP",
      "LEMMA und Sam über das berühmteste offene Problem der Informatik: P, NP, NP-Vollständigkeit, "
      "und was man in der Praxis mit schweren Problemen macht. Danach: „P versus NP“.", D(28, 16)),
-    ("folge_07_invariant_v2.mp3", "Folge 7: Invariant",
+    ("folge_07_invariant_v3.mp3", "Folge 7: Invariant",
      "LEMMA und Lea über Schleifeninvarianten, Hoare-Logik, partielle und totale Korrektheit und warum Testen "
      "allein nicht reicht. Danach das Liebeslied „Invariant“.", D(28, 17)),
-    ("folge_08_recursion.mp3", "Folge 8: Recursion (Base Case)",
+    ("folge_08_recursion_v2.mp3", "Folge 8: Recursion (Base Case)",
      "LEMMA und Kim über Rekursion, Basisfall, Stack Overflow, vollständige Induktion, die Türme von Hanoi und "
      "dynamische Programmierung. Danach: „Recursion“.", D(28, 18)),
     ("folge_09_goedel_v2.mp3", "Folge 9: Undecidable Heart",

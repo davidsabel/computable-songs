@@ -50,28 +50,28 @@
   <item>
     <title>Folge 8: Recursion (Base Case)</title>
     <description>LEMMA und Kim über Rekursion, Basisfall, Stack Overflow, vollständige Induktion, die Türme von Hanoi und dynamische Programmierung. Danach: „Recursion“.</description>
-    <enclosure url="https://davidsabel.github.io/computable-songs/folge_08_recursion.mp3" length="9961388" type="audio/mpeg"/>
-    <guid isPermaLink="false">computable-songs-folge_08_recursion.mp3</guid>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_08_recursion_v2.mp3" length="9990188" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_08_recursion_v2.mp3</guid>
     <pubDate>Mon, 28 Dec 2026 18:00:00 +0000</pubDate>
-    <itunes:duration>10:22</itunes:duration>
+    <itunes:duration>10:24</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
     <title>Folge 7: Invariant</title>
     <description>LEMMA und Lea über Schleifeninvarianten, Hoare-Logik, partielle und totale Korrektheit und warum Testen allein nicht reicht. Danach das Liebeslied „Invariant“.</description>
-    <enclosure url="https://davidsabel.github.io/computable-songs/folge_07_invariant_v2.mp3" length="10686380" type="audio/mpeg"/>
-    <guid isPermaLink="false">computable-songs-folge_07_invariant_v2.mp3</guid>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_07_invariant_v3.mp3" length="10636844" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_07_invariant_v3.mp3</guid>
     <pubDate>Mon, 28 Dec 2026 17:00:00 +0000</pubDate>
-    <itunes:duration>11:07</itunes:duration>
+    <itunes:duration>11:04</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
     <title>Folge 6: P versus NP</title>
     <description>LEMMA und Sam über das berühmteste offene Problem der Informatik: P, NP, NP-Vollständigkeit, und was man in der Praxis mit schweren Problemen macht. Danach: „P versus NP“.</description>
-    <enclosure url="https://davidsabel.github.io/computable-songs/folge_06_pnp.mp3" length="12466604" type="audio/mpeg"/>
-    <guid isPermaLink="false">computable-songs-folge_06_pnp.mp3</guid>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_06_pnp_v2.mp3" length="12496172" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_06_pnp_v2.mp3</guid>
     <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
-    <itunes:duration>12:59</itunes:duration>
+    <itunes:duration>13:00</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
