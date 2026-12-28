@@ -8,7 +8,8 @@
   <description>„Minimum Viable Album“, das erste Album von Corollary: nur die Musik zum Podcast „Computable Songs – Vertonte Informatik“: Songs über Informatik von der fiktiven Band Corollary, musikalisch vom Britpop angehaucht. Musik KI-generiert mit ACE-Step (Apache 2.0); Idee, Texte und Arrangement: David Sabel mit Claude.</description>
   <itunes:author>Corollary</itunes:author>
   <itunes:type>serial</itunes:type>
-  <itunes:image href="https://davidsabel.github.io/computable-songs/cover.jpg"/>
+  <itunes:image href="https://davidsabel.github.io/computable-songs/album.jpg"/>
+  <image><url>https://davidsabel.github.io/computable-songs/album.jpg</url><title>Corollary – Minimum Viable Album</title><link>https://davidsabel.github.io/computable-songs/</link></image>
   <itunes:category text="Music"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
