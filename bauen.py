@@ -10,7 +10,7 @@ HINWEIS = ("Stimmen und Musik sind KI-generiert: Sprache mit Qwen3-TTS (Alibaba,
            "und den Gästen sind aus Textbeschreibungen entworfen und gehören keiner echten Person. Musik mit ACE-Step "
            "(Apache 2.0), gespielt von der fiktiven Band Corollary. Idee, Texte und Arrangement: David Sabel mit Claude.")
 FOLGEN = [  # (Datei, Titel, Beschreibung, Datum)
-    ("folge_01_halting_v3.mp3", "Folge 1: The Halting Song",
+    ("folge_01_halting_v4.mp3", "Folge 1: The Halting Song",
      "Die erste Folge: LEMMA stellt den Podcast vor und spricht mit Elif über das Halteproblem – von Hilberts "
      "Entscheidungsproblem und Turings Aufsatz von 1936 über das Diagonalargument bis zu Praxis, Semi-Entscheidbarkeit, "
      "KI und Quantencomputern. Danach: „The Halting Song“.",
