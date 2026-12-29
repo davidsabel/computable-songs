@@ -13,6 +13,7 @@ SONGS = [  # Ordner, Titel, Symbol auf dem Cover
     ("07_turing-complete", "Turing Complete", "▯▮▯▮"),
     ("03_lambda-calculus", "Lambda Calculus", "λ"),
     ("02_contextual-equivalence", "Contextual Equivalence", "C[ ]"),
+    ("04_functional-programming-ballade", "Functional Programming Ballad", "f ∘ g"),
     ("05_p-versus-np", "P versus NP", "P≟NP"),
     ("08_invariant", "Invariant", "{I}"),
     ("09_recursion-base-case", "Recursion (Base Case)", "f(f(f()))"),
