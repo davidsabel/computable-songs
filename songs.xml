@@ -290,12 +290,12 @@ the fun of programming will never end,
 Erlang and OCaml, Haskell and Scheme,
 the languages I love, the code I dream.</description>
     <content:encoded><![CDATA[<p>[Verse 1]<br>I remember the first time I saw a lambda,<br>quiet and pure in the evening light,<br>no loops, no state, no variables changing,<br>just functions, and everything felt right.<br><br>[Pre-Chorus]<br>And I fell for the way you compose,<br>f after g, and the story goes.<br><br>[Chorus]<br>Oh, functional programming,<br>the fun of programming is back again,<br>Haskell and Lisp, ML and Scheme,<br>the languages I love, the code I dream.<br><br>[Verse 2]<br>You were lazy, I was strict,<br>you waited while I rushed and picked,<br>you never evaluated more than you need,<br>call by need, while I called by value at full speed.<br><br>[Pre-Chorus]<br>And your types kept me safe through the night,<br>if it compiles, it may be right.<br><br>[Chorus]<br>Oh, functional programming,<br>the fun of programming is back again,<br>Haskell and Lisp, ML and Scheme,<br>the languages I love, the code I dream.<br><br>[Bridge]<br>They said the world is full of side effects,<br>mutable hearts and broken states,<br>but you wrapped it all in a monad,<br>and you taught me how to wait.<br><br>[Final Chorus]<br>Oh, functional programming,<br>the fun of programming will never end,<br>Erlang and OCaml, Haskell and Scheme,<br>the languages I love, the code I dream.</p>]]></content:encoded>
-    <enclosure url="https://davidsabel.github.io/computable-songs/songs/functional-programming-ballad.mp3" length="4801874" type="audio/mpeg"/>
+    <enclosure url="https://davidsabel.github.io/computable-songs/songs/functional-programming-ballad.mp3" length="7305240" type="audio/mpeg"/>
     <guid isPermaLink="false">computable-songs-song-functional-programming-ballad</guid>
     <pubDate>Mon, 28 Dec 2026 07:56:00 +0000</pubDate>
     <itunes:image href="https://davidsabel.github.io/computable-songs/songs/functional-programming-ballad.jpg"/>
     <itunes:episode>5</itunes:episode>
-    <itunes:duration>3:20</itunes:duration>
+    <itunes:duration>5:04</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>

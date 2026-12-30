@@ -45,8 +45,8 @@
   "mp3": "songs/functional-programming-ballad.mp3",
   "jpg": "songs/functional-programming-ballad.jpg",
   "text": "[Verse 1]\nI remember the first time I saw a lambda,\nquiet and pure in the evening light,\nno loops, no state, no variables changing,\njust functions, and everything felt right.\n\n[Pre-Chorus]\nAnd I fell for the way you compose,\nf after g, and the story goes.\n\n[Chorus]\nOh, functional programming,\nthe fun of programming is back again,\nHaskell and Lisp, ML and Scheme,\nthe languages I love, the code I dream.\n\n[Verse 2]\nYou were lazy, I was strict,\nyou waited while I rushed and picked,\nyou never evaluated more than you need,\ncall by need, while I called by value at full speed.\n\n[Pre-Chorus]\nAnd your types kept me safe through the night,\nif it compiles, it may be right.\n\n[Chorus]\nOh, functional programming,\nthe fun of programming is back again,\nHaskell and Lisp, ML and Scheme,\nthe languages I love, the code I dream.\n\n[Bridge]\nThey said the world is full of side effects,\nmutable hearts and broken states,\nbut you wrapped it all in a monad,\nand you taught me how to wait.\n\n[Final Chorus]\nOh, functional programming,\nthe fun of programming will never end,\nErlang and OCaml, Haskell and Scheme,\nthe languages I love, the code I dream.",
-  "groesse": 4801874,
-  "dauer": "3:20",
+  "groesse": 7305240,
+  "dauer": "5:04",
   "datum": "Mon, 28 Dec 2026 07:56:00 +0000"
  },
  {
