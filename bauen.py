@@ -78,7 +78,7 @@ import json
 SONGS = json.load(open("songs_liste.json", encoding="utf8")) if os.path.exists("songs_liste.json") else []
 songliste = "".join(f"""<div class="song"><img src="{x['jpg']}" alt=""><div class="sd"><b>{x['nr']:02d}. {e(x['titel'])}</b> <small>{x['dauer']}</small>
 <audio controls preload="none" src="{x['mp3']}"></audio><details><summary>Liedtext</summary><pre>{e(x['text'])}</pre></details></div></div>""" for x in SONGS)
-liste = "".join(f"""<article><h2>{e(t)}</h2><p>{e(b)}</p><audio controls preload="none" src="{f}"></audio><div class="tempo">Tempo: <button data-r="1" class="an">1×</button><button data-r="1.25">1,25×</button><button data-r="1.5">1,5×</button><button data-r="2">2×</button></div><details class="notes"><summary>Show-Notes: Quellen und Originalarbeiten</summary>{notiz_html(f)}</details></article>"""
+liste = "".join(f"""<article><h2>{e(t)}</h2><p>{e(b)}</p><audio controls preload="none" src="{f}"></audio><div class="tempo">Tempo: <input type="range" min="0.75" max="2" step="0.05" value="1" aria-label="Abspieltempo"> <output>1,00×</output></div><details class="notes"><summary>Show-Notes: Quellen und Originalarbeiten</summary>{notiz_html(f)}</details></article>"""
                 for f, t, b, d in reversed(FOLGEN))
 open("index.html", "w").write(f"""<!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -93,7 +93,7 @@ small{{color:#aab}}
 .qr{{display:flex;gap:14px;align-items:center;flex-wrap:wrap}} .qr img{{width:110px;border-radius:6px}} .qr .feed{{flex:1}}
 .song{{display:flex;gap:16px;align-items:flex-start;background:#ffffff0d;border-radius:12px;padding:12px;margin:12px 0}} .song img{{width:110px;border-radius:8px}} .sd{{flex:1}} .sd audio{{margin:6px 0}} pre{{white-space:pre-wrap;font-family:inherit;color:#ccc;font-size:.92em}} summary{{cursor:pointer;color:#ff6b6b}} h2#songs{{margin-top:40px}}
 .notes{{margin-top:10px;font-size:.9em;color:#ccc}} .notes li{{margin:6px 0}}
-.tempo{{margin-top:8px;color:#bbb;font-size:.9em}} .tempo button{{margin-left:6px;background:#2a2a2a;color:#eee;border:1px solid #555;border-radius:8px;padding:4px 10px;cursor:pointer}} .tempo button.an{{background:#c62828;border-color:#e53935}}
+.tempo{{margin-top:8px;color:#bbb;font-size:.9em}} .tempo{{display:flex;align-items:center;gap:10px}} .tempo input{{flex:1;max-width:320px;accent-color:#e53935}} .tempo output{{min-width:4em;font-variant-numeric:tabular-nums}}
 </style></head><body><main>
 <header><img src="cover.jpg" alt="Cover: CS – Computable Songs"><div><h1>Computable Songs</h1><p>Vertonte Informatik</p></div></header>
 <p>{e(BESCHR)}</p>
@@ -108,9 +108,8 @@ small{{color:#aab}}
 <div class="qr"><img src="qr_seite.png" alt="QR-Code Webseite"><p><small>Diese Seite auf dem Handy öffnen</small></p></div>
 <p><small><a href="https://davidsabel.de">Impressum &amp; Datenschutz: davidsabel.de</a></small></p>
 </main><script>
-document.querySelectorAll("article").forEach(a=>{{const au=a.querySelector("audio");
-a.querySelectorAll(".tempo button").forEach(b=>b.onclick=()=>{{au.playbackRate=+b.dataset.r;au.defaultPlaybackRate=+b.dataset.r;
-a.querySelectorAll(".tempo button").forEach(x=>x.classList.toggle("an",x===b));}});}});
+document.querySelectorAll("article").forEach(a=>{{const au=a.querySelector("audio"),r=a.querySelector(".tempo input"),o=a.querySelector(".tempo output");
+r.oninput=()=>{{au.playbackRate=+r.value;au.defaultPlaybackRate=+r.value;o.textContent=(+r.value).toFixed(2).replace(".",",")+"×";}};}});
 </script></body></html>
 """)
 print("feed.xml und index.html gebaut,", len(FOLGEN), "Folge(n)")
