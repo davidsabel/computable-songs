@@ -30,7 +30,7 @@ FOLGEN = [  # (Datei, Titel, Beschreibung, Datum)
      'LEMMA und Robin über die Frage, wann zwei Programme wirklich gleich sind: Kontexte, Beobachtungen, Nichtdeterminismus und Compiler. Danach: „Contextual Equivalence“.', D(28, 17)),
     ("folge_09_pnp_v4.mp3", "Folge 9: P versus NP",
      'LEMMA und Sam über das berühmteste offene Problem der Informatik: P, NP, NP-Vollständigkeit, und was man in der Praxis mit schweren Problemen macht. Danach: „P versus NP“.', D(28, 18)),
-    ("folge_10_goedel_v5.mp3", "Folge 10: Undecidable Heart",
+    ("folge_10_goedel_v6.mp3", "Folge 10: Undecidable Heart",
      'LEMMA und Alex über Kurt Gödel, die Unvollständigkeitssätze, wahre aber unbeweisbare Aussagen und den Zusammenhang mit dem Halteproblem. Danach: „Undecidable Heart“.', D(28, 19)),
     ("folge_11_garbage_v4.mp3", "Folge 11: Garbage Collector",
      'LEMMA und Mia über Speicherverwaltung: Speicherlecks, Mark and Sweep, Referenzzählen, Generationen und Speichersicherheit. Danach das Trennungslied „Garbage Collector“.', D(28, 20)),
