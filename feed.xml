@@ -97,10 +97,10 @@ Quellen und Originalarbeiten:
 – Edsger W. Dijkstra: Notes on Structured Programming (EWD249), 1970. https://www.cs.utexas.edu/~EWD/transcriptions/EWD02xx/EWD249/EWD249.html
 – Joshua Bloch: Extra, Extra – Read All About It: Nearly All Binary Searches and Mergesorts are Broken. Google Research Blog, 2. Juni 2006. https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/</description>
     <content:encoded><![CDATA[<p>LEMMA und Lea über Schleifeninvarianten, Hoare-Logik, partielle und totale Korrektheit und warum Testen allein nicht reicht. Danach das Liebeslied „Invariant“.</p><p><b>Quellen und Originalarbeiten</b></p><ul><li>Robert W. Floyd: Assigning meanings to programs. Proceedings of Symposia in Applied Mathematics 19, 19–32, 1967. <a href="https://doi.org/10.1090/psapm/019/0235771">doi.org/10.1090/psapm/019/0235771</a></li><li>C. A. R. Hoare: An axiomatic basis for computer programming. Communications of the ACM 12(10), 576–580, 1969. <a href="https://doi.org/10.1145/363235.363259">doi.org/10.1145/363235.363259</a></li><li>C. A. R. Hoare: Quicksort. The Computer Journal 5(1), 10–16, 1962. <a href="https://doi.org/10.1093/comjnl/5.1.10">doi.org/10.1093/comjnl/5.1.10</a></li><li>Edsger W. Dijkstra: Notes on Structured Programming (EWD249), 1970. <a href="https://www.cs.utexas.edu/~EWD/transcriptions/EWD02xx/EWD249/EWD249.html">www.cs.utexas.edu/~EWD/transcriptions/EWD02xx/EWD249/EWD249.html</a></li><li>Joshua Bloch: Extra, Extra – Read All About It: Nearly All Binary Searches and Mergesorts are Broken. Google Research Blog, 2. Juni 2006. <a href="https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/">research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/</a></li></ul>]]></content:encoded>
-    <enclosure url="https://davidsabel.github.io/computable-songs/folge_07_invariant_v6.mp3" length="10647980" type="audio/mpeg"/>
-    <guid isPermaLink="false">computable-songs-folge_07_invariant_v6.mp3</guid>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_07_invariant_v7.mp3" length="10566572" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_07_invariant_v7.mp3</guid>
     <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
-    <itunes:duration>11:05</itunes:duration>
+    <itunes:duration>11:00</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>

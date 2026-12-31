@@ -24,7 +24,7 @@ FOLGEN = [  # (Datei, Titel, Beschreibung, Datum)
      'LEMMA und Ben über funktionale Programmierung: reine Funktionen, Haskell, Rekursion statt Schleifen und warum das heute überall auftaucht. Danach: die Ballade.', D(28, 14)),
     ("folge_06_recursion_v5.mp3", "Folge 6: Recursion (Base Case)",
      'LEMMA und Kim über Rekursion, Basisfall, Stack Overflow, vollständige Induktion, die Türme von Hanoi und dynamische Programmierung. Danach: „Recursion“.', D(28, 15)),
-    ("folge_07_invariant_v6.mp3", "Folge 7: Invariant",
+    ("folge_07_invariant_v7.mp3", "Folge 7: Invariant",
      'LEMMA und Lea über Schleifeninvarianten, Hoare-Logik, partielle und totale Korrektheit und warum Testen allein nicht reicht. Danach das Liebeslied „Invariant“.', D(28, 16)),
     ("folge_08_kontext_v5.mp3", "Folge 8: Contextual Equivalence",
      'LEMMA und Robin über die Frage, wann zwei Programme wirklich gleich sind: Kontexte, Beobachtungen, Nichtdeterminismus und Compiler. Danach: „Contextual Equivalence“.', D(28, 17)),
