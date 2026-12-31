@@ -65,8 +65,6 @@ QUELLEN = {
  ("Alan M. Turing: Computing Machinery and Intelligence. Mind 59(236), 433–460, 1950.", DOI + "10.1093/mind/LIX.236.433"),
  ("John McCarthy, Marvin Minsky, Nathaniel Rochester, Claude Shannon: A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence, 31. August 1955. Nachdruck: AI Magazine 27(4), 12–14, 2006.", "https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html"),
  ("Henry G. Rice: Classes of recursively enumerable sets and their decision problems. Transactions of the AMS 74(2), 358–366, 1953.", DOI + "10.1090/s0002-9947-1953-0053041-6"),
- ("Urheberrechtsgesetz § 44b: Text und Data Mining (Nutzungsvorbehalt in maschinenlesbarer Form).", "https://www.gesetze-im-internet.de/urhg/__44b.html"),
- ("Verordnung (EU) 2024/1689 über künstliche Intelligenz (KI-Verordnung).", "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"),
 ],
 "hello": [
  ("Brian W. Kernighan: A Tutorial Introduction to the Language B. Bell Labs, Januar 1973 (erstes bekanntes „hello, world“).", "https://www.bell-labs.com/usr/dmr/www/btut.pdf"),
