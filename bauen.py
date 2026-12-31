@@ -106,7 +106,7 @@ small{{color:#aab}}
 {songliste}
 <p><small>{e(HINWEIS)}</small></p>
 <div class="qr"><img src="qr_seite.png" alt="QR-Code Webseite"><p><small>Diese Seite auf dem Handy öffnen</small></p></div>
-<p><small><a href="https://davidsabel.de">Impressum &amp; Datenschutz: davidsabel.de</a></small></p>
+<p><small>David Sabel · <a href="https://davidsabel.de">davidsabel.de</a></small></p>
 </main><script>
 document.querySelectorAll("article").forEach(a=>{{const au=a.querySelector("audio"),r=a.querySelector(".tempo input"),o=a.querySelector(".tempo output");
 r.oninput=()=>{{au.playbackRate=+r.value;au.defaultPlaybackRate=+r.value;o.textContent=(+r.value).toFixed(2).replace(".",",")+"×";}};}});
