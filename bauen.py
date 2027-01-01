@@ -1,6 +1,8 @@
 """Erzeugt feed.xml (Podcast-RSS) und index.html aus FOLGEN. Aufruf: python3 bauen.py"""
 import os, subprocess, html
 from shownotes import quellen
+from termine import REIHE, termin, jetzt
+import songsfeed
 from email.utils import format_datetime
 from datetime import datetime, timezone
 BASIS = "https://davidsabel.github.io/computable-songs/"
@@ -37,6 +39,10 @@ FOLGEN = [  # (Datei, Titel, Beschreibung, Datum)
     ("folge_12_hello_v5.mp3", "Folge 12: Hello, World (Reprise)",
      'Das Staffelfinale: LEMMA und Elif blicken auf alle Folgen zurück – und auf das allererste Programm. Danach: „Hello, World“.', D(28, 21)),
 ]
+import re as _re
+_key = lambda f: _re.search(r"folge_\d+_([a-z]+)", f).group(1)
+FOLGEN = [(f, t, b, termin([k for k, _ in REIHE].index(_key(f)))) for f, t, b, _ in FOLGEN]
+FOLGEN = [x for x in FOLGEN if x[3] <= jetzt()]   # nur schon erschienene Folgen
 def dauer(p):
     s = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
                              capture_output=True, text=True).stdout); return f"{int(s//60)}:{int(s%60):02d}"
@@ -75,7 +81,7 @@ open("feed.xml", "w").write(f"""<?xml version="1.0" encoding="UTF-8"?>
 </rss>
 """)
 import json
-SONGS = json.load(open("songs_liste.json", encoding="utf8")) if os.path.exists("songs_liste.json") else []
+SONGS = sorted(songsfeed.schreibe(json.load(open("songs_liste.json", encoding="utf8"))), key=lambda x: x["nr"])
 songliste = "".join(f"""<div class="song"><img src="{x['jpg']}" alt=""><div class="sd"><b>{x['nr']:02d}. {e(x['titel'])}</b> <small>{x['dauer']}</small>
 <audio controls preload="none" src="{x['mp3']}"></audio><details><summary>Liedtext</summary><pre>{e(x['text'])}</pre></details></div></div>""" for x in SONGS)
 liste = "".join(f"""<article><h2>{e(t)}</h2><p>{e(b)}</p><audio controls preload="none" src="{f}"></audio><div class="tempo">Tempo: <input type="range" min="0.75" max="2" step="0.05" value="1" aria-label="Abspieltempo"> <output>1,00×</output></div><details class="notes"><summary>Show-Notes: Quellen und Originalarbeiten</summary>{notiz_html(f)}</details></article>"""
@@ -112,4 +118,4 @@ document.querySelectorAll("article").forEach(a=>{{const au=a.querySelector("audi
 r.oninput=()=>{{au.playbackRate=+r.value;au.defaultPlaybackRate=+r.value;o.textContent=(+r.value).toFixed(2).replace(".",",")+"×";}};}});
 </script></body></html>
 """)
-print("feed.xml und index.html gebaut,", len(FOLGEN), "Folge(n)")
+print("feed.xml, songs.xml und index.html gebaut,", len(FOLGEN), "Folge(n),", len(SONGS), "Song(s)")

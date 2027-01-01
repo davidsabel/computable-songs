@@ -55,35 +55,6 @@ for i, (ordner, titel, sym) in enumerate(SONGS):
     liste.append(dict(nr=i+1, titel=titel, mp3=mp3, jpg=jpg, text=text, groesse=os.path.getsize(mp3), dauer=f"{int(dauer//60)}:{int(dauer%60):02d}",
                       datum=format_datetime(start - timedelta(minutes=i))))
 json.dump(liste, open("songs_liste.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-e = html.escape
-items = "".join(f"""
-  <item>
-    <title>{e(f"{x['nr']:02d}. {x['titel']}")}</title>
-    <description>{e(x['text'])}</description>
-    <content:encoded><![CDATA[<p>{x['text'].replace(chr(10), '<br>')}</p>]]></content:encoded>
-    <enclosure url="{BASIS}{x['mp3']}" length="{x['groesse']}" type="audio/mpeg"/>
-    <guid isPermaLink="false">computable-songs-song-{slug(x['titel'])}</guid>
-    <pubDate>{x['datum']}</pubDate>
-    <itunes:image href="{BASIS}{x['jpg']}"/>
-    <itunes:episode>{x['nr']}</itunes:episode>
-    <itunes:duration>{x['dauer']}</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>""" for x in liste)
-open("songs.xml", "w", encoding="utf8").write(f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
-<channel>
-  <title>Corollary – Minimum Viable Album (die Songs zu Computable Songs)</title>
-  <link>{BASIS}</link>
-  <atom:link href="{BASIS}songs.xml" rel="self" type="application/rss+xml"/>
-  <language>en</language>
-  <description>„Minimum Viable Album“, das erste Album von Corollary: nur die Musik zum Podcast „Computable Songs – Vertonte Informatik“: Songs über Informatik von der fiktiven Band Corollary, musikalisch vom Britpop angehaucht. Musik KI-generiert mit ACE-Step (Apache 2.0); Idee, Texte und Arrangement: David Sabel mit Claude.</description>
-  <itunes:author>Corollary</itunes:author>
-  <itunes:type>serial</itunes:type>
-  <itunes:image href="{BASIS}album.jpg"/>
-  <image><url>{BASIS}album.jpg</url><title>Corollary – Minimum Viable Album</title><link>{BASIS}</link></image>
-  <itunes:category text="Music"/>
-  <itunes:explicit>false</itunes:explicit>{items}
-</channel>
-</rss>
-""")
+from songsfeed import schreibe
+schreibe(liste)
 print(len(liste), "Songs")
