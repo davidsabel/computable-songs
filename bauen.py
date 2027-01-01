@@ -73,6 +73,7 @@ open("feed.xml", "w").write(f"""<?xml version="1.0" encoding="UTF-8"?>
   <language>de</language>
   <description>{e(BESCHR + " " + HINWEIS)}</description>
   <itunes:author>David Sabel</itunes:author>
+  <itunes:owner><itunes:name>David Sabel</itunes:name><itunes:email>dsabel@online.de</itunes:email></itunes:owner>
   <itunes:image href="{BASIS}cover.jpg"/>
   <image><url>{BASIS}cover.jpg</url><title>{e(TITEL)}</title><link>{BASIS}</link></image>
   <itunes:category text="Education"/>

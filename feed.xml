@@ -7,6 +7,7 @@
   <language>de</language>
   <description>Informatik zum Hören: LEMMA bespricht mit Gästen je ein Thema der Informatik – vom Halteproblem bis zum Lambda-Kalkül. Am Ende jeder Folge läuft der passende Song, gespielt von LEMMAs Band Corollary, musikalisch vom Britpop angehaucht. Stimmen und Musik sind KI-generiert: Sprache mit Qwen3-TTS (Alibaba, Apache 2.0), die Stimmen von LEMMA und den Gästen sind aus Textbeschreibungen entworfen und gehören keiner echten Person. Musik mit ACE-Step (Apache 2.0), gespielt von der fiktiven Band Corollary. Idee, Texte und Arrangement: David Sabel mit Claude.</description>
   <itunes:author>David Sabel</itunes:author>
+  <itunes:owner><itunes:name>David Sabel</itunes:name><itunes:email>dsabel@online.de</itunes:email></itunes:owner>
   <itunes:image href="https://davidsabel.github.io/computable-songs/cover.jpg"/>
   <image><url>https://davidsabel.github.io/computable-songs/cover.jpg</url><title>Computable Songs – Vertonte Informatik</title><link>https://davidsabel.github.io/computable-songs/</link></image>
   <itunes:category text="Education"/>
