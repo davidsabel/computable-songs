@@ -1,7 +1,7 @@
 """Erzeugt feed.xml (Podcast-RSS) und index.html aus FOLGEN. Aufruf: python3 bauen.py"""
 import os, subprocess, html
 from shownotes import quellen
-from termine import REIHE, termin, jetzt
+from termine import REIHE, termin, jetzt, hole
 import songsfeed
 from email.utils import format_datetime
 from datetime import datetime, timezone
@@ -43,6 +43,7 @@ import re as _re
 _key = lambda f: _re.search(r"folge_\d+_([a-z]+)", f).group(1)
 FOLGEN = [(f, t, b, termin([k for k, _ in REIHE].index(_key(f)))) for f, t, b, _ in FOLGEN]
 FOLGEN = [x for x in FOLGEN if x[3] <= jetzt()]   # nur schon erschienene Folgen
+for _x in FOLGEN: hole(_x[0])
 def dauer(p):
     s = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
                              capture_output=True, text=True).stdout); return f"{int(s//60)}:{int(s%60):02d}"

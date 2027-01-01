@@ -1,12 +1,13 @@
 """Schreibt songs.xml aus songs_liste.json: nur Songs, deren Folge schon erschienen ist, mit deren Datum."""
 import html, re
 from email.utils import format_datetime
-from termine import jetzt, song_termin
+from termine import jetzt, song_termin, hole
 BASIS = "https://davidsabel.github.io/computable-songs/"
 def slug(t): return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
 def schreibe(alle):
     liste = [dict(x, datum=format_datetime(song_termin(x["titel"]))) for x in alle if song_termin(x["titel"]) <= jetzt()]
     liste.sort(key=lambda x: song_termin(x["titel"]), reverse=True)
+    for x in liste: hole(x["mp3"])
     e = html.escape
     items = "".join(f"""
       <item>

@@ -17,3 +17,11 @@ def jetzt() -> datetime:
     j = os.environ.get("JETZT"); return datetime.fromisoformat(j).replace(tzinfo=BERLIN) if j else datetime.now(BERLIN)
 def song_termin(titel: str) -> datetime:
     return termin([s for _, s in REIHE].index(titel))
+
+
+def hole(datei):
+    """Erschienene Datei aus dem privaten Dateien-Repo (Ordner dateien/) ins öffentliche Repo kopieren."""
+    import os, shutil
+    if not os.path.exists(datei):
+        os.makedirs(os.path.dirname(datei) or ".", exist_ok=True)
+        shutil.copy2(os.path.join("dateien", datei), datei)
