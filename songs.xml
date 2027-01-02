@@ -12,6 +12,58 @@
       <image><url>https://davidsabel.github.io/computable-songs/album.jpg</url><title>Corollary – Minimum Viable Album</title><link>https://davidsabel.github.io/computable-songs/</link></image>
       <itunes:category text="Music"/>
       <itunes:explicit>false</itunes:explicit>
+      <item>
+        <title>01. The Halting Song</title>
+        <description>[Verse 1]
+I wrote a program late last night,
+I fed it to itself to see,
+will it ever come back to me?
+
+[Pre-Chorus]
+Turing told us long ago,
+some things you never get to know.
+
+[Chorus]
+This is the halting song,
+it may never end, it may go on and on,
+no machine can tell you right or wrong,
+if it ever stops, this halting song.
+
+[Verse 2]
+Build a box that says &quot;it halts&quot;,
+then flip it round and feed it in,
+it loops whenever it says stop,
+
+[Pre-Chorus]
+Turing told us long ago,
+some things you never get to know.
+
+[Chorus]
+This is the halting song,
+it may never end, it may go on and on,
+no machine can tell you right or wrong,
+this halting song,
+you&#x27;re right or wrong,
+if it ever stops, this halting song.
+
+[Bridge]
+Nobody knows yet.
+
+[Final Chorus]
+This is the halting song,
+it may never end, it may go on and on,
+no machine can tell you right or wrong,
+tell you right or wrong,
+this halting song.</description>
+        <content:encoded><![CDATA[<p>[Verse 1]<br>I wrote a program late last night,<br>I fed it to itself to see,<br>will it ever come back to me?<br><br>[Pre-Chorus]<br>Turing told us long ago,<br>some things you never get to know.<br><br>[Chorus]<br>This is the halting song,<br>it may never end, it may go on and on,<br>no machine can tell you right or wrong,<br>if it ever stops, this halting song.<br><br>[Verse 2]<br>Build a box that says "it halts",<br>then flip it round and feed it in,<br>it loops whenever it says stop,<br><br>[Pre-Chorus]<br>Turing told us long ago,<br>some things you never get to know.<br><br>[Chorus]<br>This is the halting song,<br>it may never end, it may go on and on,<br>no machine can tell you right or wrong,<br>this halting song,<br>you're right or wrong,<br>if it ever stops, this halting song.<br><br>[Bridge]<br>Nobody knows yet.<br><br>[Final Chorus]<br>This is the halting song,<br>it may never end, it may go on and on,<br>no machine can tell you right or wrong,<br>tell you right or wrong,<br>this halting song.</p>]]></content:encoded>
+        <enclosure url="https://davidsabel.github.io/computable-songs/songs/the-halting-song.mp3" length="4218181" type="audio/mpeg"/>
+        <guid isPermaLink="false">computable-songs-song-the-halting-song</guid>
+        <pubDate>Sat, 02 Jan 2027 00:00:00 +0100</pubDate>
+        <itunes:image href="https://davidsabel.github.io/computable-songs/songs/the-halting-song.jpg"/>
+        <itunes:episode>1</itunes:episode>
+        <itunes:duration>2:55</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
     </channel>
     </rss>
     

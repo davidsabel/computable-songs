@@ -12,5 +12,22 @@
   <image><url>https://davidsabel.github.io/computable-songs/cover.jpg</url><title>Computable Songs – Vertonte Informatik</title><link>https://davidsabel.github.io/computable-songs/</link></image>
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
+  <item>
+    <title>Folge 1: The Halting Song</title>
+    <description>Die erste Folge: LEMMA stellt den Podcast vor und spricht mit Elif über das Halteproblem – von Hilberts Entscheidungsproblem und Turings Aufsatz von 1936 über das Diagonalargument bis zu Praxis, Semi-Entscheidbarkeit, KI und Quantencomputern. Danach: „The Halting Song“.
+
+Quellen und Originalarbeiten:
+– David Hilbert, Wilhelm Ackermann: Grundzüge der theoretischen Logik. Springer, Berlin 1928 (Formulierung des Entscheidungsproblems).
+– Alan M. Turing: On Computable Numbers, with an Application to the Entscheidungsproblem. Proceedings of the London Mathematical Society s2-42(1), 230–265, 1937 (eingereicht 1936). https://doi.org/10.1112/plms/s2-42.1.230
+– Alonzo Church: An Unsolvable Problem of Elementary Number Theory. American Journal of Mathematics 58(2), 345–363, 1936. https://doi.org/10.2307/2371045
+– Peter W. Shor: Algorithms for quantum computation: discrete logarithms and factoring. Proc. 35th FOCS, 124–134, 1994. https://doi.org/10.1109/SFCS.1994.365700
+– Lov K. Grover: A fast quantum mechanical algorithm for database search. Proc. 28th STOC, 212–219, 1996. https://doi.org/10.1145/237814.237866</description>
+    <content:encoded><![CDATA[<p>Die erste Folge: LEMMA stellt den Podcast vor und spricht mit Elif über das Halteproblem – von Hilberts Entscheidungsproblem und Turings Aufsatz von 1936 über das Diagonalargument bis zu Praxis, Semi-Entscheidbarkeit, KI und Quantencomputern. Danach: „The Halting Song“.</p><p><b>Quellen und Originalarbeiten</b></p><ul><li>David Hilbert, Wilhelm Ackermann: Grundzüge der theoretischen Logik. Springer, Berlin 1928 (Formulierung des Entscheidungsproblems).</li><li>Alan M. Turing: On Computable Numbers, with an Application to the Entscheidungsproblem. Proceedings of the London Mathematical Society s2-42(1), 230–265, 1937 (eingereicht 1936). <a href="https://doi.org/10.1112/plms/s2-42.1.230">doi.org/10.1112/plms/s2-42.1.230</a></li><li>Alonzo Church: An Unsolvable Problem of Elementary Number Theory. American Journal of Mathematics 58(2), 345–363, 1936. <a href="https://doi.org/10.2307/2371045">doi.org/10.2307/2371045</a></li><li>Peter W. Shor: Algorithms for quantum computation: discrete logarithms and factoring. Proc. 35th FOCS, 124–134, 1994. <a href="https://doi.org/10.1109/SFCS.1994.365700">doi.org/10.1109/SFCS.1994.365700</a></li><li>Lov K. Grover: A fast quantum mechanical algorithm for database search. Proc. 28th STOC, 212–219, 1996. <a href="https://doi.org/10.1145/237814.237866">doi.org/10.1145/237814.237866</a></li></ul>]]></content:encoded>
+    <enclosure url="https://davidsabel.github.io/computable-songs/folge_01_halting_v9.mp3" length="16482860" type="audio/mpeg"/>
+    <guid isPermaLink="false">computable-songs-folge_01_halting_v9.mp3</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0100</pubDate>
+    <itunes:duration>17:10</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
 </channel>
 </rss>
